@@ -3,1618 +3,259 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Golf Safari × Ni Biashara — Technology Partnership Brief</title>
-  <meta name="description" content="Private partnership brief for Safari Golf leadership: why Ni Biashara should be the technology partner helping the Safari golf community leverage Golf Safari as its official digital ecosystem." />
+  <title>Golf Safari × Ni Biashara — Safari Golf Partnership Brief</title>
+  <meta name="description" content="A private Safari Golf partnership brief from Ni Biashara: turning Golf Safari into a serious digital standard for competition, community, data, and premium experiences." />
   <meta name="robots" content="noindex,nofollow" />
-  <meta property="og:title" content="Golf Safari × Ni Biashara — Technology Partnership Brief" />
-  <meta property="og:description" content="Private partnership brief for Safari Golf leadership: why Ni Biashara should be the technology partner helping the Safari golf community leverage Golf Safari as its official digital ecosystem." />
+  <meta property="og:title" content="Golf Safari × Ni Biashara — Safari Golf Partnership Brief" />
+  <meta property="og:description" content="A private Safari Golf partnership brief from Ni Biashara: app, website, Safari Index, agents, and community technology ecosystem." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="assets/golf-safari-landing-desktop.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,750;9..144,900&family=Instrument+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
   <style>
-    :root {
-      --bg: #060606;
-      --bg-soft: #0d0b08;
-      --panel: rgba(17, 13, 10, 0.9);
-      --panel-2: rgba(13, 13, 13, 0.92);
-      --line: rgba(201, 168, 76, 0.22);
-      --line-strong: rgba(226, 201, 126, 0.5);
-      --text: #f6efdf;
-      --muted: #c7bca4;
-      --soft: #998b73;
-      --gold: #c9a84c;
-      --gold-2: #ead79f;
-      --gold-3: #8b6b20;
-      --navy: #101a2a;
-      --success: #d5be78;
-      --shadow: 0 30px 90px rgba(0,0,0,.42);
-      --radius-xl: 34px;
-      --radius-lg: 26px;
-      --radius-md: 18px;
-      --max: 1240px;
-    }
-
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: Inter, system-ui, sans-serif;
-      color: var(--text);
-      background:
-        radial-gradient(circle at 16% 10%, rgba(201,168,76,.16), transparent 25%),
-        radial-gradient(circle at 84% 14%, rgba(19,33,61,.32), transparent 22%),
-        linear-gradient(180deg, #080808 0%, #0b0907 32%, #070707 100%);
-      overflow-x: hidden;
-    }
-
-    body::before {
-      content: "";
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 0;
-      opacity: .08;
-      background-image:
-        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
-      background-size: 92px 92px;
-      mask-image: radial-gradient(circle at center, black, transparent 80%);
-    }
-
-    a { color: inherit; text-decoration: none; }
-    img { display: block; max-width: 100%; }
-
-    .progress {
-      position: fixed;
-      inset: 0 auto auto 0;
-      height: 2px;
-      width: 100%;
-      transform-origin: left center;
-      transform: scaleX(0);
-      background: linear-gradient(90deg, var(--gold), var(--gold-2), #f5e9c2);
-      z-index: 120;
-    }
-
-    .shell { position: relative; z-index: 1; }
-
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 110;
-      backdrop-filter: blur(16px) saturate(1.1);
-      background: rgba(8,8,8,.72);
-      border-bottom: 1px solid rgba(255,255,255,.06);
-    }
-
-    .topbar-inner,
-    .footer-inner,
-    .container {
-      max-width: var(--max);
-      margin: 0 auto;
-      padding-left: 24px;
-      padding-right: 24px;
-    }
-
-    .topbar-inner {
-      padding-top: 16px;
-      padding-bottom: 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 18px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      min-width: 0;
-    }
-
-    .brand-mark {
-      width: 54px;
-      height: 54px;
-      padding: 0;
-      border-radius: 50%;
-      background: rgba(255,255,255,.96);
-      border: 1px solid rgba(255,255,255,.12);
-      box-shadow: 0 14px 32px rgba(0,0,0,.22), inset 0 1px 0 rgba(255,255,255,.22);
-      object-fit: cover;
-    }
-
-    .eyebrow {
-      font-size: .7rem;
-      letter-spacing: .18em;
-      text-transform: uppercase;
-      color: var(--gold-2);
-      margin-bottom: 4px;
-    }
-
-    .brand-title {
-      font-size: .96rem;
-      font-weight: 700;
-      color: var(--text);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .brand-title em {
-      font-style: normal;
-      color: var(--gold-2);
-      font-weight: 600;
-    }
-
-    .topnav {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-    }
-
-    .topnav a {
-      font-size: .78rem;
-      text-transform: uppercase;
-      letter-spacing: .12em;
-      color: var(--muted);
-      transition: color .22s ease;
-    }
-
-    .topnav a:hover { color: var(--text); }
-
-    .cta-link {
-      padding: 12px 18px;
-      border-radius: 999px;
-      color: #120e08 !important;
-      background: linear-gradient(135deg, var(--gold-2), var(--gold));
-      font-weight: 800;
-      box-shadow: 0 16px 30px rgba(201,168,76,.18);
-    }
-
-    main section { padding: 30px 0 0; }
-
-    .hero {
-      padding-top: 52px;
-      padding-bottom: 4px;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.05fr .95fr;
-      gap: 26px;
-      align-items: stretch;
-    }
-
-    .hero-copy,
-    .hero-stage,
-    .story-shell,
-    .card,
-    .proof-card,
-    .question-panel,
-    .quote-band,
-    .credential-band,
-    .section-frame {
-      position: relative;
-      overflow: hidden;
-      border-radius: var(--radius-xl);
-      border: 1px solid rgba(255,255,255,.08);
-      box-shadow: var(--shadow);
-      background: linear-gradient(180deg, rgba(18,14,10,.9), rgba(9,9,9,.92));
-    }
-
-    .hero-copy,
-    .hero-stage,
-    .story-shell,
-    .section-frame,
-    .quote-band,
-    .credential-band,
-    .card,
-    .proof-card,
-    .question-panel {
-      padding: 28px;
-    }
-
-    .hero-copy {
-      min-height: 700px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background:
-        radial-gradient(circle at top right, rgba(201,168,76,.13), transparent 30%),
-        linear-gradient(180deg, rgba(19,15,11,.94), rgba(10,10,10,.94));
-    }
-
-    .private-chip,
-    .status-chip,
-    .mini-chip,
-    .floating-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      width: fit-content;
-      padding: 10px 14px;
-      border-radius: 999px;
-      border: 1px solid var(--line);
-      background: rgba(201,168,76,.08);
-      color: var(--gold-2);
-      font-size: .72rem;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-      font-weight: 700;
-    }
-
-    .relationship-rail {
-      margin: 22px 0 8px;
-      display: grid;
-      grid-template-columns: 1fr auto 1fr;
-      gap: 18px;
-      align-items: center;
-      max-width: 680px;
-    }
-
-    .relationship-node {
-      padding: 16px 18px;
-      border-radius: 22px;
-      border: 1px solid rgba(255,255,255,.08);
-      background: linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.015));
-      position: relative;
-      min-height: 102px;
-    }
-
-    .relationship-node::after {
-      content: "";
-      position: absolute;
-      top: 50%;
-      width: 24px;
-      height: 1px;
-      background: linear-gradient(90deg, rgba(226,201,126,0), rgba(226,201,126,.7));
-      transform: translateY(-50%);
-    }
-
-    .relationship-node:first-child::after {
-      right: -18px;
-    }
-
-    .relationship-node:last-child::after {
-      left: -18px;
-      transform: translateY(-50%) scaleX(-1);
-    }
-
-    .relationship-label {
-      display: block;
-      color: var(--gold-2);
-      text-transform: uppercase;
-      letter-spacing: .15em;
-      font-size: .64rem;
-      margin-bottom: 10px;
-      font-weight: 700;
-    }
-
-    .relationship-node strong {
-      display: block;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 1.6rem;
-      line-height: .95;
-      letter-spacing: -.02em;
-      margin-bottom: 8px;
-      color: var(--text);
-    }
-
-    .relationship-node p {
-      margin: 0;
-      color: var(--soft);
-      font-size: .82rem;
-      line-height: 1.45;
-    }
-
-    .relationship-seal {
-      width: 112px;
-      height: 112px;
-      border-radius: 50%;
-      padding: 8px;
-      background: radial-gradient(circle at 50% 45%, rgba(255,255,255,.98), rgba(245,239,225,.94));
-      border: 1px solid rgba(255,255,255,.1);
-      box-shadow: 0 18px 44px rgba(0,0,0,.26);
-      display: grid;
-      place-items: center;
-    }
-
-    .relationship-seal img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      border-radius: 50%;
-    }
-
-    h1,
-    .section-title,
-    .stage-title,
-    .story-title {
-      margin: 0;
-      font-family: "Cormorant Garamond", Georgia, serif;
-      letter-spacing: -.035em;
-      line-height: .92;
-    }
-
-    h1 {
-      margin-top: 22px;
-      font-size: clamp(3.2rem, 6vw, 5.55rem);
-      max-width: 11.4ch;
-    }
-
-    .hero-lead,
-    .section-copy,
-    .card p,
-    .proof-card p,
-    .question-panel p,
-    .quote-copy,
-    .story-copy,
-    .proof-list li,
-    .op-list li {
-      color: var(--muted);
-      line-height: 1.72;
-      font-size: .98rem;
-      margin: 0;
-    }
-
-    .hero-lead {
-      max-width: 56ch;
-      margin-top: 20px;
-      font-size: 1.05rem;
-    }
-
-    .hero-lead strong,
-    .section-copy strong,
-    .card p strong,
-    .story-copy strong,
-    .quote-copy strong,
-    .proof-list strong,
-    .op-list strong {
-      color: var(--text);
-      font-weight: 700;
-    }
-
-    .hero-actions,
-    .form-actions,
-    .story-pill-row,
-    .proof-actions,
-    .metric-strip,
-    .cred-row,
-    .op-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-    }
-
-    .hero-actions { margin-top: 26px; }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 14px 20px;
-      border-radius: 999px;
-      border: 1px solid transparent;
-      font-size: .82rem;
-      text-transform: uppercase;
-      letter-spacing: .12em;
-      font-weight: 800;
-      transition: transform .2s ease, border-color .2s ease, background .2s ease;
-    }
-
-    .btn:hover { transform: translateY(-2px); }
-
-    .btn-primary {
-      color: #120e08;
-      background: linear-gradient(135deg, var(--gold-2), var(--gold));
-      box-shadow: 0 18px 34px rgba(201,168,76,.22);
-    }
-
-    .btn-secondary {
-      border-color: rgba(255,255,255,.14);
-      background: rgba(255,255,255,.03);
-      color: var(--text);
-    }
-
-    .hero-note {
-      margin-top: 18px;
-      max-width: 56ch;
-      color: var(--soft);
-      font-size: .88rem;
-      line-height: 1.65;
-    }
-
-    .metric-strip {
-      margin-top: 26px;
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 12px;
-    }
-
-    .metric {
-      padding: 14px 14px 16px;
-      border-radius: 18px;
-      border: 1px solid rgba(255,255,255,.06);
-      background: linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.015));
-    }
-
-    .metric small,
-    .section-label,
-    .proof-meta,
-    .form-label,
-    .cred-label,
-    .step-index {
-      display: block;
-      color: var(--gold-2);
-      text-transform: uppercase;
-      letter-spacing: .14em;
-      font-size: .67rem;
-      margin-bottom: 8px;
-      font-weight: 700;
-    }
-
-    .metric strong,
-    .proof-card strong,
-    .cred-card strong,
-    .story-step h3,
-    .card h3,
-    .question-panel h3 {
-      display: block;
-      font-size: 1rem;
-      line-height: 1.34;
-      color: var(--text);
-      margin: 0 0 8px;
-    }
-
-    .metric span {
-      display: block;
-      color: var(--soft);
-      font-size: .8rem;
-      line-height: 1.5;
-    }
-
-    .hero-stage {
-      min-height: 700px;
-      background:
-        linear-gradient(180deg, rgba(7,7,7,.1), rgba(7,7,7,.62)),
-        radial-gradient(circle at 65% 16%, rgba(201,168,76,.22), transparent 30%),
-        linear-gradient(180deg, #0e0c09 0%, #090909 100%);
-    }
-
-    .course-bg {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      opacity: .22;
-      filter: grayscale(.08) saturate(.7) contrast(1.06);
-      transform: scale(1.04);
-    }
-
-    .stage-layer {
-      position: relative;
-      z-index: 1;
-      min-height: 100%;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .stage-top {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      align-items: flex-start;
-      flex-wrap: wrap;
-    }
-
-    .stage-brand-lockup {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .stage-brand-seal {
-      width: 76px;
-      height: 76px;
-      border-radius: 50%;
-      padding: 6px;
-      background: rgba(245,239,225,.96);
-      box-shadow: 0 14px 36px rgba(0,0,0,.24);
-    }
-
-    .stage-brand-seal img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      border-radius: 50%;
-    }
-
-    .stage-brand-copy {
-      display: grid;
-      gap: 6px;
-    }
-
-    .stage-kicker {
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: .12em;
-      font-size: .72rem;
-      max-width: 20ch;
-    }
-
-    .stage-title {
-      margin-top: 6px;
-      font-size: clamp(2rem, 3.2vw, 3rem);
-      max-width: 9ch;
-    }
-
-    .stage-deck {
-      position: relative;
-      min-height: 380px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 12px 0;
-    }
-
-    .stage-phone,
-    .story-phone {
-      position: absolute;
-      border-radius: 36px;
-      border: 1px solid rgba(255,255,255,.12);
-      background: linear-gradient(180deg, #0d0d0d, #040404);
-      box-shadow: 0 25px 60px rgba(0,0,0,.48);
-      overflow: hidden;
-    }
-
-    .stage-phone::before,
-    .story-phone::before {
-      content: "";
-      position: absolute;
-      inset: 10px;
-      border-radius: 28px;
-      border: 1px solid rgba(255,255,255,.08);
-      pointer-events: none;
-      z-index: 3;
-    }
-
-    .stage-phone img,
-    .story-screen img,
-    .desktop-proof img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .stage-phone-a {
-      width: min(52vw, 270px);
-      aspect-ratio: 390 / 844;
-      left: 3%;
-      top: 14%;
-      transform: rotate(-7deg);
-      z-index: 1;
-    }
-
-    .stage-phone-b {
-      width: min(57vw, 298px);
-      aspect-ratio: 390 / 844;
-      right: 4%;
-      top: 0;
-      transform: rotate(6deg);
-      z-index: 2;
-    }
-
-    .stage-notes {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-    }
-
-    .note-card {
-      padding: 16px;
-      border-radius: 18px;
-      border: 1px solid rgba(255,255,255,.08);
-      background: linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.015));
-    }
-
-    .note-card h3 {
-      margin: 0 0 8px;
-      font-size: .98rem;
-    }
-
-    .note-card p {
-      margin: 0;
-      color: var(--muted);
-      line-height: 1.6;
-      font-size: .92rem;
-    }
-
-    .section-head {
-      margin-bottom: 20px;
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 20px;
-      align-items: end;
-    }
-
-    .section-kicker {
-      font-size: .74rem;
-      text-transform: uppercase;
-      letter-spacing: .18em;
-      color: var(--gold-2);
-      margin-bottom: 12px;
-    }
-
-    .section-title {
-      font-size: clamp(2.55rem, 4.6vw, 4.15rem);
-      max-width: 12.6ch;
-    }
-
-    .section-copy { margin-top: 14px; max-width: 62ch; }
-
-    .section-anchor {
-      font-size: .8rem;
-      text-transform: uppercase;
-      letter-spacing: .12em;
-      color: var(--soft);
-      padding-bottom: 8px;
-    }
-
-    .story-shell {
-      padding-top: 22px;
-      padding-bottom: 22px;
-      background:
-        radial-gradient(circle at top right, rgba(201,168,76,.14), transparent 28%),
-        linear-gradient(180deg, rgba(12,12,12,.94), rgba(8,8,8,.95));
-    }
-
-    .story-grid {
-      display: grid;
-      grid-template-columns: .88fr 1.12fr;
-      gap: 26px;
-      align-items: start;
-    }
-
-    .story-sticky {
-      position: sticky;
-      top: 104px;
-      display: grid;
-      gap: 16px;
-    }
-
-    .story-phone-wrap {
-      padding: 20px;
-      border-radius: 28px;
-      border: 1px solid rgba(255,255,255,.08);
-      background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.015));
-    }
-
-    .story-phone {
-      position: relative;
-      width: min(100%, 322px);
-      aspect-ratio: 390 / 844;
-      margin: 0 auto;
-      transform: translateZ(0);
-    }
-
-    .story-screen {
-      position: absolute;
-      inset: 0;
-      opacity: 0;
-      transform: scale(.975);
-      transition: opacity .45s ease, transform .45s ease;
-    }
-
-    .story-screen.active {
-      opacity: 1;
-      transform: scale(1);
-    }
-
-    .floating-chip {
-      position: absolute;
-      z-index: 4;
-      font-size: .64rem;
-      letter-spacing: .12em;
-      padding: 9px 12px;
-      backdrop-filter: blur(12px);
-      background: rgba(8,8,8,.55);
-      border-color: rgba(226,201,126,.25);
-    }
-
-    .chip-1 { top: 24px; right: -14px; }
-    .chip-2 { bottom: 120px; left: -12px; }
-    .chip-3 { bottom: 32px; right: -18px; }
-
-    .desktop-proof {
-      border-radius: 22px;
-      overflow: hidden;
-      border: 1px solid rgba(255,255,255,.08);
-      background: #090909;
-      box-shadow: inset 0 1px 0 rgba(255,255,255,.05);
-    }
-
-    .story-sidecopy {
-      padding: 0 8px;
-      color: var(--muted);
-      line-height: 1.7;
-      font-size: .92rem;
-    }
-
-    .story-steps {
-      display: grid;
-      gap: 16px;
-    }
-
-    .story-step {
-      padding: 22px;
-      border-radius: 24px;
-      border: 1px solid rgba(255,255,255,.08);
-      background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.015));
-      min-height: 190px;
-      transition: border-color .25s ease, transform .25s ease, background .25s ease;
-    }
-
-    .story-step.active {
-      border-color: rgba(226,201,126,.32);
-      background: linear-gradient(180deg, rgba(201,168,76,.09), rgba(255,255,255,.02));
-      transform: translateY(-2px);
-    }
-
-    .story-step p { margin-top: 8px; }
-
-    .story-points,
-    .proof-list,
-    .op-list,
-    .question-list {
-      margin: 14px 0 0;
-      padding-left: 18px;
-      display: grid;
-      gap: 8px;
-    }
-
-    .section-frame {
-      background: linear-gradient(180deg, rgba(16,18,27,.62), rgba(255,255,255,.02));
-    }
-
-    .quote-band {
-      margin-top: 18px;
-      display: grid;
-      grid-template-columns: 1.08fr .92fr;
-      gap: 18px;
-      background:
-        linear-gradient(180deg, rgba(201,168,76,.08), rgba(255,255,255,.02)),
-        linear-gradient(180deg, rgba(14,14,14,.92), rgba(8,8,8,.95));
-    }
-
-    .quote-copy {
-      font-size: 1.04rem;
-      max-width: 56ch;
-    }
-
-    .journey-track {
-      display: grid;
-      grid-template-columns: repeat(6, minmax(0, 1fr));
-      gap: 10px;
-      margin-top: 18px;
-    }
-
-    .journey-chip {
-      padding: 14px 12px;
-      border-radius: 18px;
-      border: 1px solid rgba(255,255,255,.08);
-      background: rgba(255,255,255,.025);
-      min-height: 118px;
-    }
-
-    .journey-chip strong {
-      display: block;
-      margin-bottom: 8px;
-      font-size: .86rem;
-    }
-
-    .journey-chip span {
-      display: block;
-      color: var(--soft);
-      font-size: .82rem;
-      line-height: 1.5;
-    }
-
-    .grid-3,
-    .proof-grid,
-    .question-grid,
-    .cred-grid {
-      display: grid;
-      gap: 18px;
-    }
-
-    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    .proof-grid { grid-template-columns: 1.08fr .92fr; }
-    .question-grid { grid-template-columns: 1.02fr .98fr; }
-    .cred-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-
-    .card,
-    .proof-card,
-    .question-panel,
-    .cred-card {
-      background: linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.015));
-      box-shadow: 0 18px 40px rgba(0,0,0,.18);
-    }
-
-    .card::before,
-    .proof-card::before,
-    .question-panel::before,
-    .credential-band::before,
-    .section-frame::before,
-    .story-shell::before,
-    .quote-band::before {
-      content: "";
-      position: absolute;
-      inset: 0 0 auto 0;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, rgba(226,201,126,.45), transparent);
-      opacity: .7;
-    }
-
-    .number-tag {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 44px;
-      height: 44px;
-      border-radius: 14px;
-      border: 1px solid var(--line);
-      color: var(--gold-2);
-      font-weight: 800;
-      font-size: .86rem;
-      margin-bottom: 18px;
-      background: rgba(201,168,76,.08);
-    }
-
-    .op-strip {
-      margin-top: 18px;
-      gap: 10px;
-    }
-
-    .mini-chip {
-      background: rgba(255,255,255,.03);
-      color: var(--muted);
-      border-color: rgba(255,255,255,.08);
-      font-size: .66rem;
-      letter-spacing: .13em;
-      padding: 8px 11px;
-    }
-
-    .proof-card.visual {
-      padding: 0;
-      min-height: 560px;
-      background: #090909;
-    }
-
-    .proof-card.visual img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      opacity: .94;
-    }
-
-    .proof-card .proof-body { padding: 22px 24px 24px; }
-
-    .proof-actions { margin-top: 18px; }
-
-    .proof-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 11px 14px;
-      border-radius: 999px;
-      border: 1px solid var(--line);
-      color: var(--gold-2);
-      text-transform: uppercase;
-      letter-spacing: .12em;
-      font-size: .72rem;
-      font-weight: 800;
-    }
-
-    .proof-link:hover { background: rgba(201,168,76,.08); }
-
-    .credential-band {
-      margin-top: 18px;
-      background:
-        radial-gradient(circle at 15% 0%, rgba(201,168,76,.12), transparent 20%),
-        linear-gradient(180deg, rgba(11,14,25,.96), rgba(8,8,8,.94));
-    }
-
-    .credential-copy {
-      margin-bottom: 18px;
-      max-width: 64ch;
-    }
-
-    .cred-card {
-      padding: 18px;
-      min-height: 100%;
-      border-radius: 20px;
-      border: 1px solid rgba(255,255,255,.08);
-      background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.015));
-    }
-
-    .cred-card p {
-      margin: 0;
-      color: var(--muted);
-      line-height: 1.62;
-      font-size: .92rem;
-    }
-
-    .closing { padding-bottom: 78px; }
-
-    .question-panel.featured {
-      background:
-        linear-gradient(180deg, rgba(201,168,76,.08), rgba(255,255,255,.02)),
-        linear-gradient(180deg, rgba(12,12,12,.96), rgba(8,8,8,.95));
-    }
-
-    .question-list { margin-top: 16px; }
-
-    .op-form {
-      display: grid;
-      gap: 14px;
-      margin-top: 10px;
-    }
-
-    .op-form label {
-      display: block;
-      color: var(--gold-2);
-      text-transform: uppercase;
-      letter-spacing: .14em;
-      font-size: .68rem;
-      margin-bottom: 8px;
-      font-weight: 700;
-    }
-
-    .op-form input,
-    .op-form textarea {
-      width: 100%;
-      border: 1px solid rgba(255,255,255,.1);
-      border-radius: 16px;
-      background: rgba(255,255,255,.03);
-      color: var(--text);
-      font: inherit;
-      padding: 14px 16px;
-      outline: none;
-      transition: border-color .2s ease, background .2s ease;
-    }
-
-    .op-form input:focus,
-    .op-form textarea:focus {
-      border-color: rgba(226,201,126,.45);
-      background: rgba(255,255,255,.045);
-    }
-
-    .op-form textarea {
-      min-height: 170px;
-      resize: vertical;
-      line-height: 1.6;
-    }
-
-    footer {
-      border-top: 1px solid rgba(255,255,255,.07);
-      padding: 20px 0 34px;
-      color: var(--soft);
-      font-size: .84rem;
-    }
-
-    .footer-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .reveal {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .js-ready .reveal {
-      opacity: 0;
-      transform: translateY(24px);
-      transition: opacity .65s ease, transform .65s ease;
-    }
-
-    .js-ready .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    @media (max-width: 1120px) {
-      .hero-grid,
-      .story-grid,
-      .proof-grid,
-      .question-grid,
-      .quote-band,
-      .grid-3,
-      .cred-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .metric-strip { grid-template-columns: 1fr 1fr; }
-      .journey-track { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-      .hero-copy,
-      .hero-stage { min-height: auto; }
-    }
-
-    @media (max-width: 780px) {
-      .topbar-inner,
-      .container,
-      .footer-inner { padding-left: 18px; padding-right: 18px; }
-
-      .topbar-inner {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-
-      .topnav {
-        width: 100%;
-        gap: 10px 14px;
-        justify-content: flex-start;
-      }
-
-      .hero-grid,
-      .story-grid,
-      .proof-grid,
-      .question-grid,
-      .quote-band,
-      .grid-3,
-      .cred-grid,
-      .section-head,
-      .stage-notes {
-        grid-template-columns: 1fr;
-      }
-
-      .hero,
-      main section { padding-top: 24px; }
-
-      .hero-copy,
-      .hero-stage,
-      .story-shell,
-      .card,
-      .proof-card,
-      .question-panel,
-      .quote-band,
-      .credential-band,
-      .section-frame { padding: 20px; }
-
-      .metric-strip,
-      .journey-track { grid-template-columns: 1fr; }
-
-      .relationship-rail {
-        grid-template-columns: 1fr;
-        max-width: 100%;
-        gap: 14px;
-      }
-
-      .relationship-node::after { display: none; }
-
-      .relationship-seal {
-        width: 96px;
-        height: 96px;
-        margin: 0 auto;
-      }
-
-      .stage-brand-lockup {
-        align-items: flex-start;
-      }
-
-      h1 { font-size: clamp(3rem, 16vw, 4.4rem); }
-      .section-title { max-width: 100%; }
-
-      .stage-deck { min-height: 320px; }
-      .stage-phone-a { width: 172px; left: 2%; top: 16%; }
-      .stage-phone-b { width: 188px; right: 1%; top: 5%; }
-
-      .story-sticky {
-        position: relative;
-        top: auto;
-      }
-
-      .story-phone-wrap { padding: 16px; }
-      .story-step { min-height: auto; }
-      .chip-1 { right: -6px; }
-      .chip-2 { left: -6px; }
-      .chip-3 { right: -8px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .reveal,
-      .btn,
-      .topnav a,
-      .proof-link,
-      .progress,
-      .story-screen,
-      .story-step {
-        transition: none !important;
-      }
-    }
+    :root{
+      --black:#070806;
+      --charcoal:#10110f;
+      --card:#171713;
+      --cream:#f3ead7;
+      --cream-2:#d9cfbb;
+      --muted:#b2a895;
+      --green:#153524;
+      --green-2:#1d4a30;
+      --gold:#c9a84c;
+      --gold-2:#ead79f;
+      --line:rgba(234,215,159,.16);
+      --white:#fffaf0;
+      --mono:'JetBrains Mono',ui-monospace,monospace;
+      --sans:'Instrument Sans',system-ui,sans-serif;
+      --serif:'Fraunces',Georgia,serif;
+      --max:1180px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;background:var(--black);color:var(--cream);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+    body{margin:0;overflow-x:hidden;background:
+      radial-gradient(900px 520px at 74% 8%,rgba(29,74,48,.28),transparent 60%),
+      radial-gradient(700px 420px at 9% 9%,rgba(201,168,76,.13),transparent 62%),
+      linear-gradient(180deg,#070806 0%,#0b0c0a 44%,#070806 100%)}
+    a{color:inherit;text-decoration:none}
+    img{display:block;max-width:100%}
+    button,input,textarea{font:inherit}
+
+    .progress{position:fixed;top:0;left:0;height:2px;width:100%;transform:scaleX(0);transform-origin:left center;background:linear-gradient(90deg,var(--gold),var(--green-2),var(--gold-2));z-index:200}
+    .noise{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E");mix-blend-mode:overlay}
+    .shell{position:relative;z-index:1}
+    .container{max-width:var(--max);margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+
+    .nav{position:fixed;top:0;left:0;right:0;z-index:120;padding:14px clamp(18px,4vw,44px);display:flex;justify-content:space-between;align-items:center;background:rgba(7,8,6,.62);backdrop-filter:blur(18px) saturate(1.25);border-bottom:1px solid rgba(255,255,255,.06)}
+    .brand{display:flex;align-items:center;gap:12px;min-width:0}
+    .brand img{width:38px;height:38px;border-radius:50%;background:var(--cream);object-fit:cover;border:1px solid rgba(255,255,255,.16)}
+    .brand b{display:block;color:var(--white);font-size:.9rem;letter-spacing:-.02em;line-height:1}
+    .brand span{display:block;margin-top:4px;font:700 .56rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+    .nav-links{display:flex;align-items:center;gap:22px;font:700 .68rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+    .nav-links a:hover{color:var(--cream)}
+    .nav-cta{padding:10px 16px;border-radius:999px;background:var(--cream);color:#10110f!important}
+
+    .hero{min-height:100svh;display:grid;align-items:center;padding:116px 0 54px;position:relative;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(420px,.98fr);gap:clamp(30px,5vw,70px);align-items:center}
+    .kicker{font:700 .68rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2)}
+    h1{font-family:var(--serif);font-size:clamp(4rem,8.2vw,7.7rem);line-height:.84;letter-spacing:-.07em;margin:20px 0 22px;color:var(--white);max-width:9.6ch}
+    h1 em{font-style:normal;color:var(--gold-2)}
+    .hero-copy{max-width:640px}
+    .hero-copy p{max-width:560px;margin:0 0 24px;color:var(--cream-2);font-size:clamp(1.02rem,1.3vw,1.17rem);line-height:1.55}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:13px 22px;border:1px solid rgba(255,255,255,.14);font-weight:800;font-size:.84rem;letter-spacing:-.01em;transition:transform .22s ease,border-color .22s ease,background .22s ease}
+    .btn:hover{transform:translateY(-2px);border-color:rgba(234,215,159,.42)}
+    .btn-primary{background:var(--cream);color:#0b0c0a;border-color:var(--cream)}
+    .btn-dark{background:rgba(255,255,255,.035);color:var(--cream)}
+
+    .relationship{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;margin-top:32px;max-width:600px}
+    .rel-card{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.025);border-radius:18px;padding:15px 16px;min-height:88px}
+    .rel-card small{font:700 .58rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+    .rel-card strong{display:block;margin-top:8px;font-family:var(--serif);font-size:1.42rem;line-height:.95;color:var(--cream)}
+    .rel-mark{width:84px;height:84px;border-radius:50%;background:var(--cream);padding:5px;box-shadow:0 18px 50px rgba(0,0,0,.34)}
+    .rel-mark img{width:100%;height:100%;object-fit:contain;border-radius:50%}
+
+    .artifact{position:relative;border-radius:34px;min-height:690px;overflow:hidden;border:1px solid rgba(255,255,255,.08);background:#111;box-shadow:0 36px 90px rgba(0,0,0,.42)}
+    .artifact::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,8,6,.08),rgba(7,8,6,.78));pointer-events:none}
+    .artifact-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.66;filter:saturate(.86) contrast(1.08)}
+    .artifact-top{position:absolute;z-index:2;top:24px;left:24px;right:24px;display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+    .nb-seal{width:76px;height:76px;border-radius:50%;background:var(--cream);padding:5px;box-shadow:0 16px 38px rgba(0,0,0,.35)}
+    .artifact-label{text-align:right;max-width:210px;font:700 .62rem/1.35 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cream-2)}
+    .phones{position:absolute;z-index:2;inset:112px 0 118px;display:flex;align-items:center;justify-content:center}
+    .phone{position:absolute;width:min(46%,250px);aspect-ratio:390/844;border-radius:34px;overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:0 24px 60px rgba(0,0,0,.52);background:#000}
+    .phone img{width:100%;height:100%;object-fit:cover}
+    .phone.one{transform:translateX(-38%) rotate(-6deg);z-index:1}
+    .phone.two{transform:translateX(34%) rotate(5deg);z-index:2;width:min(50%,276px)}
+    .artifact-bottom{position:absolute;z-index:3;left:24px;right:24px;bottom:24px;height:1px;background:linear-gradient(90deg,transparent,rgba(234,215,159,.55),transparent)}
+
+    section{padding:clamp(72px,10vw,130px) 0;border-top:1px solid rgba(255,255,255,.055)}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:34px}
+    .section-head h2{font-family:var(--serif);font-size:clamp(2.7rem,5.8vw,5.8rem);line-height:.86;letter-spacing:-.055em;margin:12px 0 0;max-width:8.5ch;color:var(--white)}
+    .section-head p{max-width:460px;color:var(--muted);line-height:1.55;margin:0;font-size:1rem}
+
+    .demo{display:grid;grid-template-columns:minmax(320px,.9fr) minmax(0,1.1fr);gap:clamp(26px,4vw,56px);align-items:center}
+    .demo-stage{position:sticky;top:96px;min-height:620px;border-radius:34px;overflow:hidden;border:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg,#151612,#0b0c0a);display:grid;place-items:center;padding:38px;box-shadow:0 30px 80px rgba(0,0,0,.3)}
+    .demo-phone{width:min(100%,318px);aspect-ratio:390/844;border-radius:38px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.14);box-shadow:0 26px 70px rgba(0,0,0,.48)}
+    .demo-phone img{width:100%;height:100%;object-fit:cover}
+    .demo-list{display:grid;gap:12px}
+    .demo-item{appearance:none;text-align:left;width:100%;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.025);border-radius:24px;padding:22px 24px;color:var(--cream);cursor:pointer;transition:border-color .25s ease,background .25s ease,transform .25s ease}
+    .demo-item:hover,.demo-item.active{border-color:rgba(234,215,159,.34);background:rgba(234,215,159,.06);transform:translateY(-1px)}
+    .demo-item small{display:block;font:700 .62rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-2);margin-bottom:10px}
+    .demo-item strong{display:block;font-family:var(--serif);font-size:clamp(1.65rem,3vw,2.55rem);line-height:.9;letter-spacing:-.04em;color:var(--white)}
+    .demo-item span{display:block;margin-top:10px;max-width:560px;color:var(--muted);line-height:1.5;font-size:.96rem}
+
+    .bets{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .bet{position:relative;min-height:400px;border-radius:30px;overflow:hidden;border:1px solid rgba(255,255,255,.08);background:#111;padding:24px;display:flex;flex-direction:column;justify-content:space-between}
+    .bet::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,8,6,.2),rgba(7,8,6,.9));z-index:1}
+    .bet:nth-child(2)::before{background:linear-gradient(180deg,rgba(7,8,6,.08),rgba(7,8,6,.82))}
+    .bet img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.72;filter:saturate(.86) contrast(1.05)}
+    .bet>*:not(img){position:relative;z-index:2}
+    .bet small{font:700 .62rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-2)}
+    .bet h3{margin:0;font-family:var(--serif);font-size:clamp(2rem,3vw,3.1rem);line-height:.88;letter-spacing:-.045em;color:var(--white)}
+    .bet p{margin:12px 0 0;color:var(--cream-2);line-height:1.48;font-size:.98rem;max-width:28ch}
+
+    .proof{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .proof-panel{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.025);border-radius:30px;padding:28px;min-height:310px;display:flex;flex-direction:column;justify-content:space-between}
+    .proof-panel h3{font-family:var(--serif);font-size:clamp(2.25rem,4vw,4.4rem);line-height:.86;letter-spacing:-.055em;margin:0;color:var(--white);max-width:8ch}
+    .proof-panel p{margin:18px 0 0;color:var(--muted);line-height:1.55;max-width:520px}
+    .proof-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .chip{border:1px solid rgba(234,215,159,.18);border-radius:999px;padding:9px 12px;color:var(--cream-2);font:700 .64rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.025)}
+
+    .contact{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;padding:48px;border-radius:34px;background:var(--cream);color:#111;border:1px solid rgba(255,255,255,.08)}
+    .contact h2{font-family:var(--serif);font-size:clamp(2.9rem,6vw,6.5rem);line-height:.82;letter-spacing:-.06em;margin:0;max-width:8.5ch}
+    .contact p{margin:18px 0 0;max-width:560px;color:#4a4337;line-height:1.5}
+    .contact .btn{background:#111;color:var(--cream);border-color:#111;white-space:nowrap}
+
+    footer{padding:26px 0;color:var(--muted);font:700 .62rem/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;border-top:1px solid rgba(255,255,255,.055)}
+    .footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+
+    @media (max-width:980px){
+      .hero-grid,.demo,.proof,.contact{grid-template-columns:1fr}
+      .artifact{min-height:620px}.demo-stage{position:relative;top:auto;min-height:auto}.bets{grid-template-columns:1fr}.section-head{display:grid}.section-head p{max-width:620px}.contact{padding:30px}
+    }
+    @media (max-width:680px){
+      .nav{align-items:flex-start}.nav-links a:not(.nav-cta){display:none}.brand img{width:34px;height:34px}
+      .hero{padding-top:96px}.relationship{grid-template-columns:1fr}.rel-mark{margin:0 auto;order:-1}.artifact{min-height:560px}.phone{width:190px}.phone.two{width:210px}.section-head h2{max-width:100%}.demo-stage{padding:24px}.contact .btn{width:100%}
+    }
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.demo-item{transition:none!important}}
   </style>
 </head>
 <body>
-  <div class="progress" id="progress"></div>
+  <div class="progress" id="progress"></div><div class="noise"></div>
   <div class="shell">
-    <header class="topbar">
-      <div class="topbar-inner">
-        <div class="brand">
-          <img class="brand-mark" src="assets/ni-biashara-logo.png" alt="Ni Biashara logo" />
-          <div class="brand-copy">
-            <div class="eyebrow">Private partnership brief</div>
-            <div class="brand-title">Ni Biashara <em>×</em> Golf Safari</div>
-          </div>
-        </div>
-        <nav class="topnav">
-          <a href="#experience">Experience</a>
-          <a href="#vision">Vision</a>
-          <a href="#proof">Proof</a>
-          <a class="cta-link" href="#questions">Next step</a>
-        </nav>
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Ni Biashara and Golf Safari partnership brief">
+        <img src="assets/ni-biashara-official-logo-512.png" alt="Ni Biashara" />
+        <span><b>Ni Biashara × Golf Safari</b><span>Technology partnership brief</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="#proof">Proof</a>
+        <a class="nav-cta" href="#next">Next step</a>
       </div>
-    </header>
+    </nav>
 
-    <main>
+    <main id="top">
       <section class="hero container">
         <div class="hero-grid">
-          <article class="hero-copy reveal">
-            <div>
-              <div class="private-chip">Prepared for DK / Safari Golf leadership</div>
-              <div class="relationship-rail" aria-label="Relationship between Ni Biashara, Golf Safari, and Safari Golf">
-                <div class="relationship-node">
-                  <span class="relationship-label">Product</span>
-                  <strong>Golf Safari</strong>
-                  <p>The app and digital operating layer.</p>
-                </div>
-                <div class="relationship-seal">
-                  <img src="assets/ni-biashara-logo.png" alt="Ni Biashara LLC seal" />
-                </div>
-                <div class="relationship-node">
-                  <span class="relationship-label">Community</span>
-                  <strong>Safari Golf</strong>
-                  <p>The chapters, tournaments, room, and global identity.</p>
-                </div>
-              </div>
-              <h1>Give Safari Golf a digital standard worthy of the room it already commands.</h1>
-              <p class="hero-lead">
-                <strong>Golf Safari is my app. Safari Golf is your community.</strong> I built it because I saw the friction firsthand — scorekeeping chaos, tournament admin drag, skins confusion, 19th Hole memory loss, and no serious digital layer carrying Safari culture with the level of polish and authority it deserves.
-              </p>
-              <p class="hero-lead">
-                I am not pitching blind AI. I am pitching a community asset: an app, website, identity system, and agent-powered ecosystem Safari Golf can govern, leverage, and scale from Dallas into a sponsor-ready, host-ready, globally legible platform.
-              </p>
-              <div class="hero-actions">
-                <a class="btn btn-primary" href="#experience">See the Safari flow</a>
-                <a class="btn btn-secondary" href="https://golfsafari.net" target="_blank" rel="noreferrer">Open GolfSafari.net</a>
-              </div>
-              <p class="hero-note">
-                Short version: I understand the game, the room, the technology stack, and the timing. What I am offering is the taste, urgency, and product judgment to make this feel inevitable — and to make the finished surface reflect the stature of the community behind it.
-              </p>
+          <div class="hero-copy">
+            <div class="kicker">For DK / Safari Golf leadership</div>
+            <h1>A digital standard for <em>Safari Golf.</em></h1>
+            <p>Golf Safari is my app. Safari Golf is your community. The pitch: turn the app, site, data, and AI layer into one governed asset for games, tournaments, 19th Hole culture, sponsors, clubs, and travel.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#experience">View the experience</a>
+              <a class="btn btn-dark" href="https://golfsafari.net" target="_blank" rel="noreferrer">Open GolfSafari.net</a>
             </div>
-
-            <div class="metric-strip">
-              <div class="metric">
-                <small>Starting point</small>
-                <strong>Dallas / DFW first</strong>
-                <span>Prove it inside the real community, then scale chapter by chapter.</span>
-              </div>
-              <div class="metric">
-                <small>Platform thesis</small>
-                <strong>Competition + social + data</strong>
-                <span>The round, the side games, the 19th Hole, and the numbers that matter.</span>
-              </div>
-              <div class="metric">
-                <small>Delivery posture</small>
-                <strong>Apps, AI, agents, WhatsApp</strong>
-                <span>Practical systems that remove admin drag instead of adding more tools.</span>
-              </div>
-              <div class="metric">
-                <small>Why now</small>
-                <strong>Still early enough to define the category</strong>
-                <span>Before the stack fragments and the standards get written by somebody with less cultural context.</span>
-              </div>
+            <div class="relationship" aria-label="Relationship model">
+              <div class="rel-card"><small>Product</small><strong>Golf Safari</strong></div>
+              <div class="rel-mark"><img src="assets/ni-biashara-official-logo-512.png" alt="Ni Biashara LLC" /></div>
+              <div class="rel-card"><small>Community</small><strong>Safari Golf</strong></div>
             </div>
-          </article>
+          </div>
 
-          <aside class="hero-stage reveal">
-            <img class="course-bg" src="assets/golf-safari-course.jpg" alt="Golf course background" />
-            <div class="stage-layer">
-              <div class="stage-top">
-                <div class="stage-brand-lockup">
-                  <div class="stage-brand-seal">
-                    <img src="assets/ni-biashara-logo.png" alt="Ni Biashara logo" />
-                  </div>
-                  <div class="stage-brand-copy">
-                    <div class="stage-kicker">Ni Biashara powering Golf Safari</div>
-                    <h2 class="stage-title">Let them feel the caliber before they read the case.</h2>
-                  </div>
-                </div>
-                <div class="status-chip">Safari-ready stack</div>
-              </div>
-
-              <div class="stage-deck">
-                <div class="stage-phone stage-phone-a">
-                  <img src="assets/golf-safari-live-mobile.png" alt="Golf Safari mobile screen" />
-                </div>
-                <div class="stage-phone stage-phone-b">
-                  <img src="assets/golf-safari-today.png" alt="Golf Safari today screen" />
-                </div>
-              </div>
-
-              <div class="stage-notes">
-                <div class="note-card">
-                  <h3>What stands out already</h3>
-                  <p>Golf Safari has what most golf tools do not: competition, belonging, and a real after-round social layer with actual community meaning.</p>
-                </div>
-                <div class="note-card">
-                  <h3>What Ni Biashara adds</h3>
-                  <p>The product discipline, luxury-grade presentation bar, and agentic execution to turn that into a community standard.</p>
-                </div>
-              </div>
+          <div class="artifact" aria-label="Golf Safari product artifact">
+            <img class="artifact-bg" src="assets/golf-safari-course.jpg" alt="Golf course at sunrise" />
+            <div class="artifact-top">
+              <img class="nb-seal" src="assets/ni-biashara-official-logo-512.png" alt="Ni Biashara" />
+              <div class="artifact-label">Ni Biashara craft, Golf Safari world</div>
             </div>
-          </aside>
+            <div class="phones">
+              <div class="phone one"><img src="assets/golf-safari-live-mobile.png" alt="Golf Safari mobile app screen" /></div>
+              <div class="phone two"><img src="assets/golf-safari-compete.png" alt="Golf Safari compete screen" /></div>
+            </div>
+            <div class="artifact-bottom">
+              
+            </div>
+          </div>
         </div>
       </section>
 
-      <section id="experience" class="container reveal">
+      <section id="experience" class="container">
         <div class="section-head">
-          <div>
-            <div class="section-kicker">Simulated Safari experience</div>
-            <h2 class="section-title">A scrollable product story that sells the standard, not just the software.</h2>
-            <p class="section-copy">
-              Bare minimum, this brief should not just describe the app — it should <strong>stage the feeling of stepping into a more serious Safari Golf future</strong>. Scroll this section the way a Safari player would move through a round, a rivalry, a recap, and the wider value of the platform.
-            </p>
-          </div>
-          <div class="section-anchor">Scroll to change the app state</div>
+          <div><div class="kicker">Scrollable app experience</div><h2>Show the product. Then make the case.</h2></div>
+          <p>Existing app screens do the heavy lifting. The pitch just frames the experience Safari Golf can own and scale.</p>
         </div>
-
-        <div class="story-shell">
-          <div class="story-grid">
-            <div class="story-sticky">
-              <div class="story-phone-wrap">
-                <div class="story-phone" id="story-phone">
-                  <div class="story-screen active" data-screen="1">
-                    <img src="assets/golf-safari-today.png" alt="Golf Safari today experience" />
-                  </div>
-                  <div class="story-screen" data-screen="2">
-                    <img src="assets/golf-safari-compete.png" alt="Golf Safari competition experience" />
-                  </div>
-                  <div class="story-screen" data-screen="3">
-                    <img src="assets/golf-safari-live-mobile.png" alt="Golf Safari live activity experience" />
-                  </div>
-                  <div class="story-screen" data-screen="4">
-                    <img src="assets/golf-safari-today.png" alt="Golf Safari identity and stats experience" />
-                  </div>
-                  <div class="floating-chip chip-1">Round context</div>
-                  <div class="floating-chip chip-2">19th Hole memory</div>
-                  <div class="floating-chip chip-3">Safari Index future</div>
-                </div>
-              </div>
-              <div class="desktop-proof">
-                <img src="assets/golf-safari-landing-desktop.png" alt="Golf Safari desktop landing view" />
-              </div>
-              <div class="story-sidecopy">
-                The point is not fake app interaction. The point is to let Safari Golf leadership <strong>see and feel the shape of the ecosystem</strong> rather than reading a wall of claims.
-              </div>
-            </div>
-
-            <div class="story-steps">
-              <article class="story-step active" data-step="1">
-                <span class="step-index">01 / Enter the day</span>
-                <h3>One clear place to orient the player — and impress leadership.</h3>
-                <p class="story-copy">The app should immediately answer: <strong>what is happening, who is involved, and what matters right now</strong>. Not another group-text maze. Not another spreadsheet handoff. Just the Safari day, made legible in a way that feels official.</p>
-                <ul class="story-points">
-                  <li>Event context without chatter overload</li>
-                  <li>Cleaner setup for rounds and pairings</li>
-                  <li>A product surface that already feels like the community</li>
-                </ul>
-              </article>
-
-              <article class="story-step" data-step="2">
-                <span class="step-index">02 / Compete with trust</span>
-                <h3>Competition that feels sharper because the system finally respects the stakes.</h3>
-                <p class="story-copy">Golf Safari should tighten the competitive rhythm: score flow, side-game clarity, and fewer awkward trust gaps around who said what and how the round is being carried. That is not just convenience. That is credibility.</p>
-                <ul class="story-points">
-                  <li>Cleaner structure for skins, side action, and round momentum</li>
-                  <li>Less manual reconciliation after the fact</li>
-                  <li>A stronger base for chapter and tournament governance</li>
-                </ul>
-              </article>
-
-              <article class="story-step" data-step="3">
-                <span class="step-index">03 / Keep the 19th Hole alive</span>
-                <h3>The experience should not die at the last putt.</h3>
-                <p class="story-copy">The 19th Hole is where the community hardens. That is where stories, chemistry, rematches, and identity deepen. Golf Safari should treat that layer as a feature of the culture, not an afterthought or a side note outside the product.</p>
-                <ul class="story-points">
-                  <li>Memory and recap value after the round</li>
-                  <li>More social stickiness without becoming noise</li>
-                  <li>A richer reason to return between events</li>
-                </ul>
-              </article>
-
-              <article class="story-step" data-step="4">
-                <span class="step-index">04 / Carry a number with meaning</span>
-                <h3>Safari Index can become the standard that travels.</h3>
-                <p class="story-copy">Not just a handicap echo. A <strong>Safari-native identity layer</strong> that blends official golf signals with play frequency, reliability, teammate trust, and 19th Hole reputation — giving Safari Golf a cleaner story for sponsors, clubs, hosts, and chapters worldwide.</p>
-                <ul class="story-points">
-                  <li>Representation by the numbers</li>
-                  <li>A trusted signal players want to carry</li>
-                  <li>A system the market cannot easily copy</li>
-                </ul>
-              </article>
-            </div>
+        <div class="demo">
+          <div class="demo-stage">
+            <div class="demo-phone"><img id="demo-screen" src="assets/golf-safari-today.png" alt="Golf Safari app preview" /></div>
+          </div>
+          <div class="demo-list" role="tablist" aria-label="Golf Safari experience chapters">
+            <button class="demo-item active" data-img="assets/golf-safari-today.png" type="button"><small>01 / Today</small><strong>Orient the player.</strong><span>The round and next move are clear before the first tee.</span></button>
+            <button class="demo-item" data-img="assets/golf-safari-compete.png" type="button"><small>02 / Compete</small><strong>Structure the game.</strong><span>Tournaments, skins, fields, and check-ins get one serious home.</span></button>
+            <button class="demo-item" data-img="assets/golf-safari-live-mobile.png" type="button"><small>03 / 19th Hole</small><strong>Carry the story.</strong><span>Recaps, rivalries, memories, and rematches stay with the community.</span></button>
+            <button class="demo-item" data-img="assets/golf-safari-today.png" type="button"><small>04 / Safari Index</small><strong>Represent by numbers.</strong><span>A trusted identity score for better games, sponsors, clubs, and chapters.</span></button>
           </div>
         </div>
       </section>
 
-      <section id="vision" class="container reveal">
-        <div class="section-frame">
-          <div class="section-head">
-            <div>
-              <div class="section-kicker">What I would enable</div>
-              <h2 class="section-title">Three ecosystem bets that make the business case stronger.</h2>
-              <p class="section-copy">
-                This is where my passion and qualification matter most: <strong>seeing which systems create real leverage</strong>, and sequencing them with discipline instead of spraying features everywhere and calling it innovation.
-              </p>
-            </div>
-            <div class="section-anchor">Strategic AI, not blind AI</div>
-          </div>
-
-          <div class="grid-3">
-            <article class="card">
-              <div class="number-tag">A</div>
-              <h3>Safari Index</h3>
-              <p>A community-owned player identity standard that says more than “what do you shoot?” It says: <strong>what kind of Safari Golf player are you, and what kind of game can people expect with you?</strong> That is useful on the course and powerful in the boardroom.</p>
-              <div class="op-strip">
-                <span class="mini-chip">Official handicap</span>
-                <span class="mini-chip">Play frequency</span>
-                <span class="mini-chip">Competitive trust</span>
-                <span class="mini-chip">19th Hole signal</span>
-              </div>
-            </article>
-
-            <article class="card">
-              <div class="number-tag">B</div>
-              <h3>AI caddie + WhatsApp agents</h3>
-              <p>Support the community where it already talks. Questions, reminders, tournament guidance, chapter assistance, and lightweight golf intelligence should not require everybody to live inside the app 24/7. The experience should feel premium even when it is conversational.</p>
-              <ul class="op-list">
-                <li><strong>WhatsApp-native support</strong> for real-world community behavior</li>
-                <li><strong>AI caddie moments</strong> where course and decision support actually help</li>
-                <li><strong>Agentic admin assistance</strong> that reduces organizer fatigue</li>
-              </ul>
-            </article>
-
-            <article class="card">
-              <div class="number-tag">C</div>
-              <h3>Managed tours + premium experiences</h3>
-              <p>Hotels, rentals, hosted trips, VIP event layers, and managed tour packages absolutely belong in the long game. I have simply been disciplined enough not to force that cost lane before the business case is ready — which is exactly why the opportunity still feels strategic instead of bloated.</p>
-              <ul class="op-list">
-                <li><strong>Stage premium integrations when justified</strong></li>
-                <li><strong>Use data to strengthen sponsor and host conversations</strong></li>
-                <li><strong>Expand from utility into a full Safari travel ecosystem</strong></li>
-              </ul>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="container reveal">
-        <div class="quote-band">
-          <div>
-            <div class="section-kicker">Why me</div>
-            <h2 class="section-title">My career has already walked the exact stack this next chapter needs.</h2>
-            <p class="quote-copy">
-              I have moved through <strong>on-prem, IaaS, SaaS, PaaS, data and AI, and now agentic systems</strong>. Add the fact that I know this golf culture firsthand, and the value becomes simple: I can see both the product and the operating model at the same time, which is rare and commercially useful.
-            </p>
-          </div>
-          <div>
-            <div class="section-kicker">The names matter less than the training</div>
-            <p class="quote-copy">Microsoft, AWS, and TikTok are part of my journey, but the real takeaway is judgment: what to build, what to defer, what should be governed, and what can become a durable advantage instead of a shiny detour.</p>
-            <div class="journey-track">
-              <div class="journey-chip"><strong>On-prem</strong><span>Reliability, operations, boundaries.</span></div>
-              <div class="journey-chip"><strong>IaaS</strong><span>Infrastructure leverage and scale economics.</span></div>
-              <div class="journey-chip"><strong>SaaS</strong><span>Product behavior and retention logic.</span></div>
-              <div class="journey-chip"><strong>PaaS</strong><span>Platform acceleration and integrations.</span></div>
-              <div class="journey-chip"><strong>Data + AI</strong><span>Insight, automation, and advantage.</span></div>
-              <div class="journey-chip"><strong>Agents</strong><span>Systems that can assist, route, and operate.</span></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="proof" class="container reveal">
+      <section id="ecosystem" class="container">
         <div class="section-head">
-          <div>
-            <div class="section-kicker">Proof of execution</div>
-            <h2 class="section-title">This is already more real than a pitch deck.</h2>
-            <p class="section-copy">
-              Golf Safari is not a concept costume. The live web surface exists, the product lane is active, and Ni Biashara is already operating real business systems beyond this project. That matters because Safari Golf does not need another visionary with slides — it needs a partner whose work already looks and behaves like something worth backing.
-            </p>
+          <div><div class="kicker">The ecosystem</div><h2>Three bets. One operating layer.</h2></div>
+          <p>Build the standard first. Add premium integrations when demand makes them obvious.</p>
+        </div>
+        <div class="bets">
+          <article class="bet"><img src="assets/golf-safari-course.jpg" alt="Golf course" /><small>Identity</small><div><h3>Safari Index</h3><p>Handicap plus participation, reliability, teammate trust, and 19th Hole signal.</p></div></article>
+          <article class="bet"><img src="assets/golf-safari-landing-desktop.png" alt="Golf Safari website" /><small>Assistance</small><div><h3>AI caddie + agents</h3><p>WhatsApp-native help for tournaments, pairings, reminders, and organizer load.</p></div></article>
+          <article class="bet"><img src="assets/golf-safari-compete.png" alt="Golf Safari compete screen" /><small>Expansion</small><div><h3>Managed experiences</h3><p>Trips, hotels, rentals, VIP layers, and sponsor-ready community data.</p></div></article>
+        </div>
+      </section>
+
+      <section id="proof" class="container">
+        <div class="proof">
+          <div class="proof-panel">
+            <div><div class="kicker">Why Ni Biashara</div><h3>Builder taste plus enterprise range.</h3><p>Microsoft, AWS, TikTok, cloud, data, AI, and agentic systems — grounded by lived golf culture.</p></div>
+            <div class="proof-row"><span class="chip">Microsoft</span><span class="chip">AWS</span><span class="chip">TikTok</span><span class="chip">Data + AI</span><span class="chip">Agents</span></div>
           </div>
-          <div class="section-anchor">Real surfaces. Real routes. Real follow-through.</div>
-        </div>
-
-        <div class="proof-grid">
-          <article class="proof-card visual">
-            <img src="assets/golf-safari-landing-desktop.png" alt="Golf Safari desktop preview" />
-          </article>
-
-          <article class="proof-card">
-            <div class="proof-body">
-              <div class="proof-meta">Live now</div>
-              <strong>Golf Safari already exists as a product surface.</strong>
-              <p>The web layer is live, the app direction is active, and the product thesis is clear: competition, identity, trust, and the 19th Hole carried into one ecosystem with room to mature into a serious business surface.</p>
-              <ul class="proof-list">
-                <li><strong>golfsafari.net</strong> is already live</li>
-                <li><strong>Native product direction</strong> is already under active development</li>
-                <li><strong>The brand logic is specific</strong> to Safari Golf culture, not generic golf utility</li>
-              </ul>
-              <div class="proof-actions">
-                <a class="proof-link" href="https://golfsafari.net" target="_blank" rel="noreferrer">Open GolfSafari.net</a>
-              </div>
-            </div>
-          </article>
-        </div>
-
-        <div class="credential-band">
-          <div class="section-kicker">Other active proof</div>
-          <p class="credential-copy section-copy">
-            My value is not just that I built Golf Safari. It is that I am already building across <strong>client websites, operator systems, messaging surfaces, and AI-enabled business infrastructure</strong> — the kind of breadth that makes Safari Golf look well-backed, well-routed, and ready for bigger rooms.
-          </p>
-          <div class="cred-grid">
-            <article class="cred-card">
-              <span class="cred-label">Client work</span>
-              <strong>M&amp;M African Kitchen</strong>
-              <p>Production restaurant surface and operational delivery work.</p>
-            </article>
-            <article class="cred-card">
-              <span class="cred-label">Client work</span>
-              <strong>Cate's Kitchen + Get Me Dallas</strong>
-              <p>Official client-facing surfaces that prove real-world delivery, not just private R&amp;D work.</p>
-            </article>
-            <article class="cred-card">
-              <span class="cred-label">Operating routes</span>
-              <strong>WhatsApp, Uber developer, Anthropic track</strong>
-              <p>Strategic routes already in motion for messaging, logistics, and modern AI positioning when the partnership is ready to widen its reach.</p>
-            </article>
-            <article class="cred-card">
-              <span class="cred-label">Operator products</span>
-              <strong>Frontroom / Wira</strong>
-              <p>Proof that I am building broader agentic systems, not just a one-off app.</p>
-            </article>
+          <div class="proof-panel">
+            <div><div class="kicker">Already operating</div><h3>Not a blank-sheet promise.</h3><p>Golf Safari is live. Ni Biashara is already shipping websites, operator products, WhatsApp systems, and AI-enabled tools.</p></div>
+            <div class="proof-row"><span class="chip">M&amp;M African Kitchen</span><span class="chip">Cate's Kitchen</span><span class="chip">Get Me Dallas</span></div>
           </div>
         </div>
       </section>
 
-      <section id="questions" class="closing container reveal">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">Questions / concerns / next step</div>
-            <h2 class="section-title">If Safari Golf wants a serious technology partner, let’s move like builders.</h2>
-            <p class="section-copy">
-              The case I am making is simple: <strong>Golf Safari can become a real community asset</strong>, and I am the right person to build that future with taste, urgency, and the level of seriousness the Safari Golf name deserves.
-            </p>
-          </div>
-          <div class="section-anchor">One clean contact path</div>
-        </div>
-
-        <div class="question-grid">
-          <article class="question-panel featured">
-            <h3>What Safari Golf gets by choosing me</h3>
-            <ul class="question-list">
-              <li>A tech partner who understands both the game and the architecture.</li>
-              <li>A product that already exists instead of a blank-sheet promise.</li>
-              <li>A roadmap that protects the culture while building sponsor and host leverage.</li>
-              <li>An AI strategy that serves the community experience without cheapening it.</li>
-            </ul>
-          </article>
-
-          <article class="question-panel">
-            <h3>Start the conversation</h3>
-            <p>Send the questions, the concerns, or the next move directly.</p>
-            <form class="op-form" id="mailto-form">
-              <div>
-                <label for="name">Name</label>
-                <input id="name" name="name" type="text" placeholder="Your name" />
-              </div>
-              <div>
-                <label for="email">Email</label>
-                <input id="email" name="email" type="email" placeholder="you@example.com" />
-              </div>
-              <div>
-                <label for="message">Message</label>
-                <textarea id="message" name="message" placeholder="What should we clarify, validate, or build around first?"></textarea>
-              </div>
-              <div class="form-actions">
-                <button class="btn btn-primary" type="submit">Email twe@nibiashara.biz</button>
-              </div>
-            </form>
-          </article>
+      <section id="next" class="container">
+        <div class="contact">
+          <div><div class="kicker" style="color:#5d512f">Next step</div><h2>Let’s make it official.</h2><p>Questions, concerns, or the next conversation can come straight to me.</p></div>
+          <a class="btn" href="mailto:twe@nibiashara.biz?subject=Golf%20Safari%20Technology%20Partnership">Email twe@nibiashara.biz</a>
         </div>
       </section>
     </main>
 
-    <footer>
-      <div class="footer-inner">
-        <div>Prepared by Ni Biashara LLC for Safari Golf leadership — private review surface.</div>
-        <div class="footer-links">
-          <a href="https://golfsafari.net" target="_blank" rel="noreferrer">GolfSafari.net</a>
-          <a href="https://getfrontroom.com" target="_blank" rel="noreferrer">Frontroom</a>
-        </div>
-      </div>
-    </footer>
+    <footer><div class="container footer-inner"><span>Ni Biashara LLC for Safari Golf leadership</span><span>GolfSafari.net</span></div></footer>
   </div>
-
   <script>
-    document.body.classList.add('js-ready');
-
-    const progress = document.getElementById('progress');
-    const updateProgress = () => {
-      const height = document.documentElement.scrollHeight - window.innerHeight;
-      const ratio = height > 0 ? window.scrollY / height : 0;
-      progress.style.transform = `scaleX(${Math.min(Math.max(ratio, 0), 1)})`;
-    };
-    updateProgress();
-    window.addEventListener('scroll', updateProgress, { passive: true });
-    window.addEventListener('resize', updateProgress);
-
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) entry.target.classList.add('visible');
+    const progress=document.getElementById('progress');
+    const update=()=>{const h=document.documentElement.scrollHeight-window.innerHeight;progress.style.transform=`scaleX(${h>0?Math.min(scrollY/h,1):0})`};
+    update();addEventListener('scroll',update,{passive:true});addEventListener('resize',update);
+    const screen=document.getElementById('demo-screen');
+    document.querySelectorAll('.demo-item').forEach((btn)=>{
+      btn.addEventListener('click',()=>{
+        document.querySelectorAll('.demo-item').forEach(b=>b.classList.remove('active'));
+        btn.classList.add('active');
+        screen.src=btn.dataset.img;
       });
-    }, { threshold: 0.12 });
-    document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
-
-    const storySteps = [...document.querySelectorAll('.story-step')];
-    const storyScreens = [...document.querySelectorAll('.story-screen')];
-
-    const activateStep = (stepId) => {
-      storySteps.forEach((step) => step.classList.toggle('active', step.dataset.step === stepId));
-      storyScreens.forEach((screen) => screen.classList.toggle('active', screen.dataset.screen === stepId));
-    };
-
-    const stepObserver = new IntersectionObserver((entries) => {
-      const visible = entries
-        .filter((entry) => entry.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-      if (visible) activateStep(visible.target.dataset.step);
-    }, { threshold: [0.35, 0.55, 0.75], rootMargin: '-10% 0px -20% 0px' });
-
-    storySteps.forEach((step) => stepObserver.observe(step));
-
-    const form = document.getElementById('mailto-form');
-    form?.addEventListener('submit', (event) => {
-      event.preventDefault();
-      const name = document.getElementById('name').value.trim();
-      const email = document.getElementById('email').value.trim();
-      const message = document.getElementById('message').value.trim();
-      const subject = 'Golf Safari Technology Partnership';
-      const body = [
-        name ? `Name: ${name}` : '',
-        email ? `Email: ${email}` : '',
-        '',
-        message || 'Hi Craig — I’d like to continue the Golf Safari / Safari Golf technology partnership conversation.'
-      ].filter(Boolean).join('\n');
-
-      window.location.href = `mailto:twe@nibiashara.biz?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   </script>
 </body>
