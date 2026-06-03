@@ -1,0 +1,1577 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Golf Safari × Ni Biashara — Technology Partnership Brief</title>
+  <meta name="description" content="Private partnership brief for Golf Safari leadership: why Ni Biashara should be Golf Safari's technology partner from Dallas to global community scale." />
+  <meta name="robots" content="noindex,nofollow" />
+  <meta property="og:title" content="Golf Safari × Ni Biashara — Technology Partnership Brief" />
+  <meta property="og:description" content="Private partnership brief for Golf Safari leadership: why Ni Biashara should be Golf Safari's technology partner from Dallas to global community scale." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/golf-safari-landing-desktop.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070707;
+      --bg-soft: #0f0d0a;
+      --panel: rgba(19, 15, 11, 0.84);
+      --panel-2: rgba(14, 14, 14, 0.86);
+      --line: rgba(201, 168, 76, 0.22);
+      --line-strong: rgba(226, 201, 126, 0.52);
+      --text: #f5efe1;
+      --muted: #c2b9a4;
+      --soft: #968a74;
+      --gold: #c9a84c;
+      --gold-2: #e2c97e;
+      --gold-3: #8d7028;
+      --navy: #111a2d;
+      --ink: #17110b;
+      --success: #d8bf73;
+      --shadow: 0 30px 80px rgba(0,0,0,.45);
+      --radius-xl: 32px;
+      --radius-lg: 24px;
+      --radius-md: 18px;
+      --max: 1220px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 15% 10%, rgba(201,168,76,0.14), transparent 28%),
+        radial-gradient(circle at 85% 18%, rgba(28,39,74,0.32), transparent 26%),
+        linear-gradient(180deg, #080808 0%, #0b0907 28%, #080808 100%);
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: .08;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 96px 96px;
+      mask-image: radial-gradient(circle at center, black, transparent 78%);
+      z-index: 0;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    .progress {
+      position: fixed;
+      inset: 0 auto auto 0;
+      height: 2px;
+      width: 100%;
+      transform-origin: left center;
+      transform: scaleX(0);
+      background: linear-gradient(90deg, var(--gold), var(--gold-2), #f4e9c4);
+      z-index: 120;
+    }
+
+    .shell {
+      position: relative;
+      z-index: 1;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 110;
+      backdrop-filter: blur(16px) saturate(1.1);
+      background: rgba(8,8,8,.7);
+      border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+
+    .topbar-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      padding: 6px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.02));
+      border: 1px solid rgba(255,255,255,.08);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.08);
+    }
+
+    .brand-copy {
+      min-width: 0;
+    }
+
+    .eyebrow {
+      font-size: .7rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--gold-2);
+      margin-bottom: 4px;
+    }
+
+    .brand-title {
+      font-size: .96rem;
+      font-weight: 700;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .topnav {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .topnav a {
+      font-size: .78rem;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      color: var(--muted);
+      transition: color .22s ease;
+    }
+
+    .topnav a:hover { color: var(--text); }
+
+    .cta-link {
+      padding: 12px 18px;
+      border-radius: 999px;
+      color: #120e08 !important;
+      background: linear-gradient(135deg, var(--gold-2), var(--gold));
+      font-weight: 800;
+      box-shadow: 0 16px 30px rgba(201,168,76,.18);
+    }
+
+    .container {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .hero {
+      padding: 54px 0 42px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.16fr .84fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .hero-copy,
+    .hero-visual {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(255,255,255,.08);
+      box-shadow: var(--shadow);
+      background: linear-gradient(180deg, rgba(19,15,11,.92), rgba(10,10,10,.9));
+    }
+
+    .hero-copy {
+      padding: 34px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 660px;
+    }
+
+    .private-chip {
+      align-self: flex-start;
+      margin-bottom: 22px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(201,168,76,.08);
+      color: var(--gold-2);
+      font-size: .74rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(3.1rem, 5.9vw, 5.15rem);
+      line-height: .92;
+      letter-spacing: -.035em;
+      max-width: 11.4ch;
+    }
+
+    .hero-lead {
+      max-width: 58ch;
+      margin-top: 22px;
+      font-size: 1.06rem;
+      line-height: 1.78;
+      color: var(--muted);
+    }
+
+    .hero-lead strong,
+    .section-copy strong,
+    .card p strong {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 20px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-size: .84rem;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-weight: 800;
+      transition: transform .2s ease, border-color .2s ease, background .2s ease;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    .btn-primary {
+      color: #120e08;
+      background: linear-gradient(135deg, var(--gold-2), var(--gold));
+      box-shadow: 0 18px 34px rgba(201,168,76,.22);
+    }
+
+    .btn-secondary {
+      border-color: rgba(255,255,255,.14);
+      background: rgba(255,255,255,.03);
+      color: var(--text);
+    }
+
+    .hero-note {
+      margin-top: 18px;
+      font-size: .88rem;
+      color: var(--soft);
+      line-height: 1.7;
+      max-width: 60ch;
+    }
+
+    .hero-stats {
+      margin-top: 28px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .stat {
+      padding: 15px 14px;
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,.06);
+      background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.015));
+    }
+
+    .stat-kicker {
+      font-size: .66rem;
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      color: var(--gold-2);
+      margin-bottom: 10px;
+    }
+
+    .stat-value {
+      font-size: 1rem;
+      line-height: 1.4;
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .stat small {
+      display: block;
+      margin-top: 10px;
+      color: var(--soft);
+      font-size: .8rem;
+      line-height: 1.5;
+    }
+
+    .hero-visual {
+      min-height: 660px;
+      background:
+        linear-gradient(180deg, rgba(7,7,7,.1), rgba(7,7,7,.55)),
+        radial-gradient(circle at 62% 18%, rgba(201,168,76,.22), transparent 34%),
+        linear-gradient(180deg, #0f0d0a 0%, #090909 100%);
+    }
+
+    .course-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: .22;
+      filter: grayscale(.1) saturate(.6) contrast(1.06);
+      transform: scale(1.04);
+    }
+
+    .visual-layer {
+      position: relative;
+      z-index: 1;
+      height: 100%;
+      padding: 32px 28px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .visual-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .visual-chip,
+    .micro-chip {
+      padding: 10px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(10,10,10,.42);
+      color: var(--muted);
+      font-size: .68rem;
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      font-weight: 700;
+    }
+
+    .hero-mockups {
+      position: relative;
+      min-height: 390px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 0 18px;
+    }
+
+    .phone {
+      position: absolute;
+      border-radius: 34px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: linear-gradient(180deg, #0d0d0d, #040404);
+      box-shadow: 0 25px 60px rgba(0,0,0,.48);
+      overflow: hidden;
+    }
+
+    .phone::before {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border-radius: 26px;
+      border: 1px solid rgba(255,255,255,.08);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .phone img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .phone-a {
+      width: min(54vw, 274px);
+      aspect-ratio: 390 / 844;
+      left: 2%;
+      top: 10%;
+      transform: rotate(-7deg);
+      z-index: 1;
+    }
+
+    .phone-b {
+      width: min(58vw, 302px);
+      aspect-ratio: 390 / 844;
+      right: 4%;
+      top: 1%;
+      transform: rotate(6deg);
+      z-index: 2;
+    }
+
+    .visual-bottom {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .visual-card {
+      padding: 18px;
+      border-radius: 20px;
+      border: 1px solid rgba(255,255,255,.08);
+      background: linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.015));
+    }
+
+    .visual-card h3,
+    .card h3,
+    .roadmap-phase h3,
+    .proof-card h3,
+    .question-panel h3 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      line-height: 1.3;
+    }
+
+    .visual-card p,
+    .card p,
+    .proof-card p,
+    .question-panel p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.65;
+      font-size: .94rem;
+    }
+
+    section {
+      padding: 28px 0 0;
+    }
+
+    .section-head {
+      margin-bottom: 22px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 20px;
+      align-items: end;
+    }
+
+    .section-kicker {
+      font-size: .74rem;
+      text-transform: uppercase;
+      letter-spacing: .18em;
+      color: var(--gold-2);
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-size: clamp(2.6rem, 5vw, 4rem);
+      line-height: .95;
+      letter-spacing: -.03em;
+    }
+
+    .section-copy {
+      margin: 14px 0 0;
+      max-width: 68ch;
+      color: var(--muted);
+      line-height: 1.78;
+      font-size: 1.02rem;
+    }
+
+    .section-anchor {
+      font-size: .8rem;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      color: var(--soft);
+      padding-bottom: 8px;
+    }
+
+    .grid-3,
+    .grid-4,
+    .proof-grid,
+    .asset-grid,
+    .problem-grid,
+    .journey-grid,
+    .opportunity-grid,
+    .roadmap-grid,
+    .question-grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .journey-grid { grid-template-columns: 1.2fr .8fr; }
+    .problem-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .opportunity-grid { grid-template-columns: 1.08fr .92fr; }
+    .proof-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .asset-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .roadmap-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .question-grid { grid-template-columns: 1.08fr .92fr; }
+
+    .card,
+    .proof-card,
+    .asset-card,
+    .roadmap-phase,
+    .question-panel,
+    .journey-panel {
+      position: relative;
+      overflow: hidden;
+      border-radius: 26px;
+      border: 1px solid rgba(255,255,255,.08);
+      background: linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.015));
+      box-shadow: 0 18px 40px rgba(0,0,0,.18);
+    }
+
+    .card,
+    .proof-card,
+    .asset-card,
+    .roadmap-phase,
+    .question-panel,
+    .journey-panel { padding: 24px; }
+
+    .card::before,
+    .proof-card::before,
+    .asset-card::before,
+    .roadmap-phase::before,
+    .question-panel::before,
+    .journey-panel::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(226,201,126,.45), transparent);
+      opacity: .7;
+    }
+
+    .number-tag {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      color: var(--gold-2);
+      font-weight: 800;
+      font-size: .86rem;
+      margin-bottom: 18px;
+      background: rgba(201,168,76,.08);
+    }
+
+    .journey-panel.featured {
+      background:
+        linear-gradient(180deg, rgba(201,168,76,.08), rgba(255,255,255,.02)),
+        linear-gradient(180deg, rgba(14,14,14,.92), rgba(9,9,9,.92));
+    }
+
+    .journey-lead {
+      margin: 0 0 20px;
+      color: var(--muted);
+      line-height: 1.75;
+      font-size: 1rem;
+      max-width: 60ch;
+    }
+
+    .trajectory {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .trajectory-step {
+      padding: 14px 12px;
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,.08);
+      background: rgba(255,255,255,.025);
+      min-height: 124px;
+    }
+
+    .trajectory-step strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: .86rem;
+      color: var(--text);
+    }
+
+    .trajectory-step span {
+      color: var(--soft);
+      font-size: .84rem;
+      line-height: 1.55;
+      display: block;
+    }
+
+    .timeline-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .timeline-item {
+      padding: 16px 18px;
+      border-radius: 18px;
+      border: 1px solid rgba(255,255,255,.07);
+      background: rgba(255,255,255,.025);
+    }
+
+    .timeline-item small,
+    .asset-card small,
+    .roadmap-phase small,
+    .proof-meta,
+    .op-form label,
+    .formula-label {
+      display: block;
+      color: var(--gold-2);
+      text-transform: uppercase;
+      letter-spacing: .14em;
+      font-size: .68rem;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+
+    .timeline-item strong,
+    .asset-card strong,
+    .roadmap-phase strong,
+    .proof-card strong {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 1rem;
+      line-height: 1.35;
+      color: var(--text);
+    }
+
+    .timeline-item p,
+    .asset-card p,
+    .roadmap-phase p,
+    .proof-card p,
+    .proof-bullets li,
+    .formula-copy,
+    .question-list li {
+      color: var(--muted);
+      line-height: 1.65;
+      font-size: .94rem;
+      margin: 0;
+    }
+
+    .problem-grid .card { min-height: 100%; }
+
+    .card ul,
+    .proof-bullets,
+    .question-list {
+      margin: 14px 0 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .safari-index {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .formula {
+      padding: 24px;
+      border-radius: 24px;
+      border: 1px solid rgba(255,255,255,.08);
+      background:
+        linear-gradient(180deg, rgba(201,168,76,.08), rgba(255,255,255,.025)),
+        rgba(12,12,12,.82);
+    }
+
+    .formula-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 18px 0 0;
+      font-size: 1rem;
+      color: var(--text);
+    }
+
+    .formula-pill {
+      padding: 11px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(226,201,126,.2);
+      background: rgba(255,255,255,.03);
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .formula-op {
+      font-size: 1.2rem;
+      color: var(--gold-2);
+      font-weight: 800;
+    }
+
+    .formula-copy {
+      margin-top: 18px;
+    }
+
+    .proof-card.visual {
+      padding: 0;
+      min-height: 420px;
+      background: #090909;
+    }
+
+    .proof-card.visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: .92;
+    }
+
+    .proof-card .proof-body {
+      padding: 22px 24px 24px;
+    }
+
+    .proof-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 18px;
+      padding: 11px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      color: var(--gold-2);
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: .72rem;
+      font-weight: 800;
+    }
+
+    .proof-link:hover { background: rgba(201,168,76,.08); }
+
+    .asset-card {
+      min-height: 100%;
+      background: linear-gradient(180deg, rgba(16,21,35,.6), rgba(255,255,255,.015));
+    }
+
+    .asset-card .status {
+      display: inline-flex;
+      margin-top: 14px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: rgba(216,191,115,.08);
+      border: 1px solid rgba(216,191,115,.2);
+      color: var(--gold-2);
+      font-size: .68rem;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-weight: 800;
+    }
+
+    .roadmap-phase {
+      min-height: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .roadmap-phase strong {
+      font-size: 1.1rem;
+    }
+
+    .roadmap-phase ul {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      gap: 8px;
+      color: var(--muted);
+      line-height: 1.62;
+    }
+
+    .closing {
+      padding: 42px 0 74px;
+    }
+
+    .question-panel.featured {
+      background:
+        linear-gradient(180deg, rgba(201,168,76,.08), rgba(255,255,255,.025)),
+        linear-gradient(180deg, rgba(11,11,11,.96), rgba(7,7,7,.96));
+    }
+
+    .contact-strip {
+      margin-top: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .contact-pill {
+      padding: 10px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,.1);
+      color: var(--muted);
+      background: rgba(255,255,255,.02);
+      font-size: .8rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .op-form {
+      display: grid;
+      gap: 14px;
+      margin-top: 6px;
+    }
+
+    .op-form label {
+      margin-bottom: 0;
+    }
+
+    .op-form input,
+    .op-form textarea {
+      width: 100%;
+      border: 1px solid rgba(255,255,255,.1);
+      border-radius: 16px;
+      background: rgba(255,255,255,.03);
+      color: var(--text);
+      font: inherit;
+      padding: 14px 16px;
+      outline: none;
+      transition: border-color .2s ease, background .2s ease;
+    }
+
+    .op-form input:focus,
+    .op-form textarea:focus {
+      border-color: rgba(226,201,126,.45);
+      background: rgba(255,255,255,.045);
+    }
+
+    .op-form textarea {
+      min-height: 150px;
+      resize: vertical;
+      line-height: 1.6;
+    }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-top: 6px;
+    }
+
+    .form-note {
+      color: var(--soft);
+      font-size: .84rem;
+      line-height: 1.6;
+    }
+
+    footer {
+      border-top: 1px solid rgba(255,255,255,.07);
+      padding: 20px 0 34px;
+      color: var(--soft);
+      font-size: .84rem;
+    }
+
+    .footer-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .js-ready .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .65s ease, transform .65s ease;
+    }
+
+    .js-ready .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1100px) {
+      .hero-grid,
+      .journey-grid,
+      .opportunity-grid,
+      .question-grid,
+      .safari-index,
+      .proof-grid,
+      .asset-grid,
+      .problem-grid,
+      .roadmap-grid,
+      .grid-4,
+      .grid-3 {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .trajectory {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .hero-copy,
+      .hero-visual { min-height: auto; }
+      .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 760px) {
+      .topbar-inner,
+      .container,
+      .footer-inner { padding-left: 18px; padding-right: 18px; }
+
+      .topbar-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .topnav {
+        width: 100%;
+        gap: 10px 14px;
+        justify-content: flex-start;
+      }
+
+      .hero-grid,
+      .journey-grid,
+      .opportunity-grid,
+      .question-grid,
+      .safari-index,
+      .proof-grid,
+      .asset-grid,
+      .problem-grid,
+      .roadmap-grid,
+      .grid-4,
+      .grid-3,
+      .visual-bottom,
+      .section-head {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding-top: 30px;
+      }
+
+      .hero-copy,
+      .visual-layer,
+      .card,
+      .proof-card,
+      .asset-card,
+      .roadmap-phase,
+      .question-panel,
+      .journey-panel,
+      .formula {
+        padding: 20px;
+      }
+
+      .hero-stats,
+      .trajectory {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: clamp(3.05rem, 16vw, 4.4rem);
+      }
+
+      .hero-mockups {
+        min-height: 340px;
+      }
+
+      .phone-a { width: 176px; left: 3%; top: 19%; }
+      .phone-b { width: 194px; right: 3%; top: 6%; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal,
+      .btn,
+      .topnav a,
+      .proof-link,
+      .progress {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <div class="shell">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <img class="brand-mark" src="assets/ni-biashara-logo.png" alt="Ni Biashara logo" />
+          <div class="brand-copy">
+            <div class="eyebrow">Private partnership brief</div>
+            <div class="brand-title">Golf Safari × Ni Biashara LLC</div>
+          </div>
+        </div>
+        <nav class="topnav">
+          <a href="#why-me">Why me</a>
+          <a href="#why-golf-safari">Why Golf Safari</a>
+          <a href="#safari-index">Safari Index</a>
+          <a href="#proof">Proof</a>
+          <a class="cta-link" href="#questions">Questions / next step</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <div>
+              <div class="private-chip">Prepared for DK / Golf Safari leadership</div>
+              <h1>Golf Safari deserves a technology partner that understands the game, the room, and what the platform can become.</h1>
+              <p class="hero-lead">
+                <strong>Not another AI pitch.</strong> A real product and technology partnership built by someone who already understands tournament culture, competitive rhythm, the scorekeeping pain, and the social layer that makes Golf Safari different from a generic golf app.
+              </p>
+              <p class="hero-lead">
+                My goal is simple: help Golf Safari become <strong>the operating layer for modern Safari play</strong> — starting in Dallas / DFW, then growing into a global community standard built on competition, trust, data, and the kind of post-round chemistry that keeps people coming back.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#questions">Start the conversation</a>
+                <a class="btn btn-secondary" href="https://golfsafari.net" target="_blank" rel="noreferrer">See GolfSafari.net</a>
+              </div>
+              <p class="hero-note">
+                This page is intentionally focused on <strong>fit, vision, and execution credibility</strong>. No pricing. No fluff. Just the case for why Ni Biashara is the right long-term technology partner for Golf Safari.
+              </p>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat">
+                <div class="stat-kicker">Starting point</div>
+                <div class="stat-value">Dallas / DFW first</div>
+                <small>Build from the real Golf Safari community, then scale outward without losing the culture.</small>
+              </div>
+              <div class="stat">
+                <div class="stat-kicker">Product proof</div>
+                <div class="stat-value">Golf Safari is already live</div>
+                <small>Public domain active at golfsafari.net, with native Golf Safari work continuing in the current demo lane.</small>
+              </div>
+              <div class="stat">
+                <div class="stat-kicker">Operating thesis</div>
+                <div class="stat-value">Competition + social + data</div>
+                <small>Not just score entry. The full round, the side games, the trust layer, and the 19th Hole afterglow.</small>
+              </div>
+              <div class="stat">
+                <div class="stat-kicker">Technology posture</div>
+                <div class="stat-value">Apps, AI, agents, WhatsApp</div>
+                <small>Practical systems that reduce admin friction and increase participation instead of adding more app chaos.</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <img class="course-bg" src="assets/golf-safari-course.jpg" alt="Golf course background" />
+            <div class="visual-layer">
+              <div class="visual-top">
+                <div class="visual-chip">Golf Safari — native competitive demo</div>
+                <div class="micro-chip">Dallas to global</div>
+              </div>
+
+              <div class="hero-mockups">
+                <div class="phone phone-a">
+                  <img src="assets/golf-safari-live-mobile.png" alt="Golf Safari mobile product screen" />
+                </div>
+                <div class="phone phone-b">
+                  <img src="assets/golf-safari-today.png" alt="Golf Safari today screen" />
+                </div>
+              </div>
+
+              <div class="visual-bottom">
+                <div class="visual-card">
+                  <h3>What already stands out</h3>
+                  <p>Golf Safari already has a stronger emotional center than most golf tools: <strong>competition, belonging, and the 19th Hole memory layer</strong>.</p>
+                </div>
+                <div class="visual-card">
+                  <h3>What Ni Biashara adds</h3>
+                  <p>The product system, AI strategy, messaging routes, and long-range execution discipline needed to turn a good app into a durable community platform.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="why-me" class="container reveal">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Why me</div>
+            <h2 class="section-title">My career has already moved through the exact technology layers this next chapter needs.</h2>
+            <p class="section-copy">
+              I have seen enterprise technology evolve from <strong>on-prem</strong> to <strong>IaaS</strong> to <strong>SaaS</strong> to <strong>PaaS</strong> to <strong>data and AI</strong> — and now into <strong>agentic systems</strong>. That matters because Golf Safari does not just need code. It needs someone who can decide <strong>what should be built, how it should be routed, what should wait, and what will create real leverage for the community</strong>.
+            </p>
+          </div>
+          <div class="section-anchor">Craig Nkonge / Motwe</div>
+        </div>
+
+        <div class="journey-grid">
+          <article class="journey-panel featured">
+            <p class="journey-lead">
+              My professional journey has included work around <strong>Microsoft, AWS, and TikTok</strong>, but the point is not a logo parade. The point is what that journey trained me to do: understand infrastructure, product systems, scale pressure, data flows, user behavior, and now AI orchestration — then apply that thinking to a focused community product with much sharper intent.
+            </p>
+
+            <div class="trajectory">
+              <div class="trajectory-step">
+                <strong>On‑prem</strong>
+                <span>Reliability, operations, and hard system boundaries.</span>
+              </div>
+              <div class="trajectory-step">
+                <strong>IaaS</strong>
+                <span>Infrastructure economics, availability, and cloud leverage.</span>
+              </div>
+              <div class="trajectory-step">
+                <strong>SaaS</strong>
+                <span>Product behavior, retention, subscription logic, usability.</span>
+              </div>
+              <div class="trajectory-step">
+                <strong>PaaS</strong>
+                <span>Acceleration through platform capabilities and integrations.</span>
+              </div>
+              <div class="trajectory-step">
+                <strong>Data + AI</strong>
+                <span>Turning raw activity into insight, automation, and advantage.</span>
+              </div>
+              <div class="trajectory-step">
+                <strong>Agentic systems</strong>
+                <span>Practical AI operators that can guide, answer, route, summarize, and assist in context.</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="journey-panel">
+            <div class="timeline-list">
+              <div class="timeline-item">
+                <small>What that means for Golf Safari</small>
+                <strong>I can see both the app and the operating model.</strong>
+                <p>Technology choices affect tournament flow, support burden, trust, moderation, data quality, and sponsor readiness. I design with all of that in view.</p>
+              </div>
+              <div class="timeline-item">
+                <small>Why that matters now</small>
+                <strong>This is the right moment to be deliberate.</strong>
+                <p>Golf Safari can still make smart platform decisions before it gets boxed in by scattered tools, expensive integrations, or reactive feature creep.</p>
+              </div>
+              <div class="timeline-item">
+                <small>My role</small>
+                <strong>Not just a builder. A strategic technical partner.</strong>
+                <p>I want to help shape the roadmap, prioritize the right systems, and build only what adds clear value to the Golf Safari experience.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="why-golf-safari" class="container reveal">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Why Golf Safari</div>
+            <h2 class="section-title">Golf Safari is one of the first products I built because the problem is real, visible, and worth solving properly.</h2>
+            <p class="section-copy">
+              I did not start here from theory. I started here from <strong>watching the friction firsthand</strong>: tournament setup, vet placement, complicated skins logic, scattered admin, and the messy handoff from competitive round energy into the social reality of the 19th Hole. Golf Safari stood out because it could become the place where that whole experience finally makes sense.
+            </p>
+          </div>
+          <div class="section-anchor">Real pain, real community, real upside</div>
+        </div>
+
+        <div class="problem-grid">
+          <article class="card">
+            <div class="number-tag">01</div>
+            <h3>Tournament friction</h3>
+            <p>Golf culture still leaks energy through group texts, ad hoc spreadsheets, awkward check-ins, and manual coordination that should already be structured and simple.</p>
+          </article>
+          <article class="card">
+            <div class="number-tag">02</div>
+            <h3>Trust and fairness</h3>
+            <p>Competitive fun depends on trust: who shows up, how they play, how scores are carried, how side action is understood, and whether the group believes the system.</p>
+          </article>
+          <article class="card">
+            <div class="number-tag">03</div>
+            <h3>The 19th Hole is not a side note</h3>
+            <p>The post-round moment is where community hardens. Golf Safari has a real chance to honor that instead of pretending the product stops at the last hole.</p>
+          </article>
+          <article class="card">
+            <div class="number-tag">04</div>
+            <h3>Representation by numbers</h3>
+            <p>Golf Safari can give the community a number, a profile, and a record that matter when approaching tournaments, sponsors, clubs, travel groups, and new playing circles.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="safari-index" class="container reveal">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">The strategic wedge</div>
+            <h2 class="section-title">Safari Index could become Golf Safari’s most ownable idea.</h2>
+            <p class="section-copy">
+              The biggest long-term opportunity is not just another booking or score app feature. It is the chance to define a <strong>community-native player identity system</strong>. My read is that Golf Safari can build a number people actually care about — one that respects official handicap culture but adds the social, competitive, and trust signals that make Safari play what it is.
+            </p>
+          </div>
+          <div class="section-anchor">A number with actual meaning</div>
+        </div>
+
+        <div class="opportunity-grid">
+          <article class="journey-panel featured">
+            <div class="safari-index">
+              <div class="formula">
+                <div class="formula-label">Safari Index concept</div>
+                <h3>A more complete picture of a player.</h3>
+                <div class="formula-line">
+                  <span class="formula-pill">Official handicap</span>
+                  <span class="formula-op">+</span>
+                  <span class="formula-pill">Play frequency</span>
+                  <span class="formula-op">+</span>
+                  <span class="formula-pill">Competitive reliability</span>
+                </div>
+                <div class="formula-line">
+                  <span class="formula-pill">Teammate trust</span>
+                  <span class="formula-op">+</span>
+                  <span class="formula-pill">19th Hole signal</span>
+                  <span class="formula-op">=</span>
+                  <span class="formula-pill">Safari Index</span>
+                </div>
+                <p class="formula-copy">
+                  This is not about replacing official systems. It is about <strong>adding a Golf Safari layer that reflects how the community actually experiences a player</strong> — on the course, in competition, and after the round.
+                </p>
+              </div>
+
+              <div class="journey-panel">
+                <div class="timeline-item" style="margin:0">
+                  <small>Why this matters</small>
+                  <strong>Anywhere in the world, the Safari Index should help people find a good game.</strong>
+                  <p>If the number is trusted, a player can walk into a new city, a new tournament, or a new circle and still arrive with context: competitiveness, reliability, and fit.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="journey-panel">
+            <div class="timeline-list">
+              <div class="timeline-item">
+                <small>Community value</small>
+                <strong>A number players want to carry.</strong>
+                <p>Not just “what do you shoot?” but “what kind of Golf Safari player are you?”</p>
+              </div>
+              <div class="timeline-item">
+                <small>Business value</small>
+                <strong>Stronger data for sponsorship and tournament positioning.</strong>
+                <p>A credible identity layer creates better segmentation, better storytelling, and better leverage in partner conversations.</p>
+              </div>
+              <div class="timeline-item">
+                <small>Platform value</small>
+                <strong>It gives Golf Safari a system the market cannot easily copy.</strong>
+                <p>Features are easy to imitate. A living community standard with behavior, trust, and identity behind it is much harder to replicate.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="container reveal">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">What I would enable</div>
+            <h2 class="section-title">Strategic AI, not blind AI.</h2>
+            <p class="section-copy">
+              My vision for Golf Safari is not to sprinkle AI on top of the product and call it innovation. It is to use AI where it actually reduces chaos, improves clarity, and increases participation. That means targeted systems with clear roles inside the Golf Safari community.
+            </p>
+          </div>
+          <div class="section-anchor">Useful where it counts</div>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="number-tag">A</div>
+            <h3>WhatsApp-native Golf Safari agents</h3>
+            <p>Golf Safari should be able to meet people where they already are. With the WhatsApp route available through my operator stack, community members would not need to live inside the app for every question, reminder, pairing update, or tournament assist moment.</p>
+            <ul>
+              <li>Tournament questions and reminders</li>
+              <li>Group-specific support in Golf Safari chats</li>
+              <li>Fast answers on timing, pairings, or event logistics</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="number-tag">B</div>
+            <h3>Community operations layer</h3>
+            <p>Golf Safari can become the place where chapters, events, recaps, competitive identity, and player memory stay organized instead of drifting between disconnected tools.</p>
+            <ul>
+              <li>Cleaner event administration</li>
+              <li>Structured tournament follow-through</li>
+              <li>Better continuity across rounds, leagues, and rematches</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="number-tag">C</div>
+            <h3>Booking and integration discipline</h3>
+            <p>Yes, richer booking features and premium integrations are possible. The reason I have not forced that lane early is simple: <strong>those features carry cost</strong>. I would rather sequence them when revenue or sponsorship logic makes them worth the investment.</p>
+            <ul>
+              <li>Build the right base first</li>
+              <li>Add paid integration complexity only when justified</li>
+              <li>Protect Golf Safari from expensive premature architecture</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="proof" class="container reveal">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Proof of execution</div>
+            <h2 class="section-title">This is not hypothetical capability.</h2>
+            <p class="section-copy">
+              Ni Biashara is already building and operating real business surfaces. Golf Safari matters to me because it is one of the earliest and most personal examples of where I believe this work can go, but it does not stand alone. The broader point is that I already build across websites, apps, operator systems, and customer-facing workflows.
+            </p>
+          </div>
+          <div class="section-anchor">Real work, not a pitch costume</div>
+        </div>
+
+        <div class="proof-grid">
+          <article class="proof-card visual">
+            <img src="assets/golf-safari-landing-desktop.png" alt="Golf Safari landing page preview" />
+          </article>
+
+          <article class="proof-card">
+            <div class="proof-body">
+              <div class="proof-meta">Golf Safari</div>
+              <h3>Already in motion as a live product surface.</h3>
+              <p>Golf Safari is not just a deck idea. The public web surface is live, and the native Golf Safari demo lane continues to sharpen the product around competition, identity, and the 19th Hole experience.</p>
+              <ul class="proof-bullets">
+                <li>Live domain verified at <strong>golfsafari.net</strong></li>
+                <li>Native demo lane active in the current Golf Safari workspace</li>
+                <li>Clear product thesis around competitive golf culture</li>
+              </ul>
+              <a class="proof-link" href="https://golfsafari.net" target="_blank" rel="noreferrer">Open GolfSafari.net</a>
+            </div>
+          </article>
+
+          <article class="proof-card">
+            <div class="proof-body">
+              <div class="proof-meta">Other active work</div>
+              <h3>Business systems, client surfaces, and operator products already under way.</h3>
+              <p>I am already operating across real delivery surfaces, including:</p>
+              <ul class="proof-bullets">
+                <li><strong>M&amp;M African Kitchen</strong> — production restaurant site</li>
+                <li><strong>Ngemi Dallas</strong> — active client festival website work</li>
+                <li><strong>Frontroom / Wira</strong> — AI operator and WhatsApp business-assistant products</li>
+                <li><strong>Additional Africa-facing workstreams</strong> that can eventually create bigger Golf Safari brand reach</li>
+              </ul>
+              <a class="proof-link" href="https://getfrontroom.com" target="_blank" rel="noreferrer">See Frontroom</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="container reveal">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Strategic assets already in hand</div>
+            <h2 class="section-title">Official routes matter when you want to move beyond early-stage ideas.</h2>
+            <p class="section-copy">
+              Part of my value is not just building screens. It is building from a stack that is already maturing toward real operating leverage: messaging, partner-track positioning, developer routes, and multi-platform delivery that can support Golf Safari as the opportunity expands.
+            </p>
+          </div>
+          <div class="section-anchor">Systems that compound</div>
+        </div>
+
+        <div class="asset-grid">
+          <article class="asset-card">
+            <small>Messaging route</small>
+            <strong>WhatsApp operator lane</strong>
+            <p>Ni Biashara already maintains the WhatsApp Cloud/API operating route needed to imagine Golf Safari support and assist flows where the community already talks.</p>
+            <span class="status">Ready for strategic use</span>
+          </article>
+
+          <article class="asset-card">
+            <small>Partner-track</small>
+            <strong>Anthropic follow-through is already on the board</strong>
+            <p>Anthropic partner-track follow-through is already a named business priority in my portfolio, which helps position Golf Safari inside a modern AI ecosystem rather than as a one-off experiment.</p>
+            <span class="status">In progress</span>
+          </article>
+
+          <article class="asset-card">
+            <small>Developer access</small>
+            <strong>Uber developer route identified</strong>
+            <p>Relevant developer routes are being opened and mapped early, so future mobility, logistics, or event-adjacent integrations are easier to evaluate when they become strategically useful.</p>
+            <span class="status">Route established</span>
+          </article>
+
+          <article class="asset-card">
+            <small>Execution stack</small>
+            <strong>Web, native, AI, and operator systems under one roof</strong>
+            <p>Instead of stitching together five disconnected vendors, Golf Safari can work with a partner that understands the full stack from product UX through AI operations and messaging.</p>
+            <span class="status">Active now</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="container reveal">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">What partnership could look like</div>
+            <h2 class="section-title">A focused roadmap, not a random feature pile.</h2>
+            <p class="section-copy">
+              If we work together, I would want us to move with discipline: protect what makes Golf Safari special, sequence investment intelligently, and keep the product rooted in community value rather than trend-chasing.
+            </p>
+          </div>
+          <div class="section-anchor">Build only what earns its place</div>
+        </div>
+
+        <div class="roadmap-grid">
+          <article class="roadmap-phase">
+            <small>Phase 1</small>
+            <strong>Lock the Golf Safari core</strong>
+            <ul>
+              <li>Sharpen the competitive product spine</li>
+              <li>Reduce admin friction around rounds and tournaments</li>
+              <li>Keep the 19th Hole layer lightweight but meaningful</li>
+            </ul>
+          </article>
+
+          <article class="roadmap-phase">
+            <small>Phase 2</small>
+            <strong>Introduce identity and assist systems</strong>
+            <ul>
+              <li>Formalize the Safari Index concept</li>
+              <li>Bring smart WhatsApp/community assist flows online</li>
+              <li>Create stronger player, chapter, and event memory</li>
+            </ul>
+          </article>
+
+          <article class="roadmap-phase">
+            <small>Phase 3</small>
+            <strong>Expand leverage when revenue supports it</strong>
+            <ul>
+              <li>Add richer integrations only when they justify their cost</li>
+              <li>Use data to support sponsorship and tournament outreach</li>
+              <li>Position Golf Safari as a global community platform, not just a local utility</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="questions" class="closing container reveal">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Questions / concerns / next step</div>
+            <h2 class="section-title">If Golf Safari wants a serious technology partner, let’s talk like builders.</h2>
+            <p class="section-copy">
+              I want Golf Safari’s business. More importantly, I want Golf Safari to feel that choosing Ni Biashara is the obvious move: the partner who understands the culture, can see the roadmap, can build the right systems, and will not waste time chasing shiny nonsense.
+            </p>
+          </div>
+          <div class="section-anchor">Direct line: twe@nibiashara.biz</div>
+        </div>
+
+        <div class="question-grid">
+          <article class="question-panel featured">
+            <h3>What I am offering Golf Safari</h3>
+            <p>A long-range technical partnership centered on product judgment, execution quality, strategic AI use, and community-first systems.</p>
+            <ul class="question-list">
+              <li>Protect the Golf Safari identity instead of flattening it into generic golf tech.</li>
+              <li>Build the highest-value systems first and hold expensive complexity until it earns its turn.</li>
+              <li>Give Golf Safari a stronger community data story for tournaments, sponsorships, and expansion.</li>
+              <li>Keep the technology aligned with the real experience: the round, the rivalry, and the room after the round.</li>
+            </ul>
+            <div class="contact-strip">
+              <a class="contact-pill" href="mailto:twe@nibiashara.biz">twe@nibiashara.biz</a>
+              <a class="contact-pill" href="https://golfsafari.net" target="_blank" rel="noreferrer">golfsafari.net</a>
+              <a class="contact-pill" href="https://getfrontroom.com" target="_blank" rel="noreferrer">getfrontroom.com</a>
+            </div>
+          </article>
+
+          <article class="question-panel">
+            <h3>Send questions or concerns directly</h3>
+            <p>This form drafts an email to <strong>twe@nibiashara.biz</strong> with the subject line already prepared.</p>
+            <form class="op-form" id="mailto-form">
+              <div>
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" placeholder="Your name" />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" />
+              </div>
+              <div>
+                <label for="message">Question / concern</label>
+                <textarea id="message" name="message" placeholder="What would you want clarified, validated, or explored first?"></textarea>
+              </div>
+              <div class="form-actions">
+                <button class="btn btn-primary" type="submit">Draft the email</button>
+                <a class="btn btn-secondary" href="mailto:twe@nibiashara.biz?subject=Golf%20Safari%20Technology%20Partnership">Open email directly</a>
+              </div>
+              <div class="form-note">If your mail app does not open automatically, use the direct email link or write to twe@nibiashara.biz with the subject “Golf Safari Technology Partnership.”</div>
+            </form>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <div>Prepared by Ni Biashara LLC for Golf Safari leadership — private review surface.</div>
+        <div class="footer-links">
+          <a href="https://golfsafari.net" target="_blank" rel="noreferrer">GolfSafari.net</a>
+          <a href="mailto:twe@nibiashara.biz">twe@nibiashara.biz</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.body.classList.add('js-ready');
+    const progress = document.getElementById('progress');
+    const updateProgress = () => {
+      const height = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = height > 0 ? window.scrollY / height : 0;
+      progress.style.transform = `scaleX(${Math.min(Math.max(ratio, 0), 1)})`;
+    };
+    updateProgress();
+    window.addEventListener('scroll', updateProgress, { passive: true });
+    window.addEventListener('resize', updateProgress);
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    const form = document.getElementById('mailto-form');
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const subject = 'Golf Safari Technology Partnership';
+      const body = [
+        name ? `Name: ${name}` : '',
+        email ? `Email: ${email}` : '',
+        '',
+        'Question / concern:',
+        message || '[Add your message here]'
+      ].filter(Boolean).join('\n');
+      window.location.href = `mailto:twe@nibiashara.biz?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    });
+  </script>
+</body>
+</html>
