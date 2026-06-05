@@ -4,258 +4,826 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Golf Safari × Ni Biashara — Safari Golf Partnership Brief</title>
-  <meta name="description" content="A private Safari Golf partnership brief from Ni Biashara: turning Golf Safari into a serious digital standard for competition, community, data, and premium experiences." />
+  <meta name="description" content="A premium private partnership brief for DK and Safari Golf leadership: the case for making Golf Safari the official digital standard with Ni Biashara as technology partner." />
   <meta name="robots" content="noindex,nofollow" />
   <meta property="og:title" content="Golf Safari × Ni Biashara — Safari Golf Partnership Brief" />
-  <meta property="og:description" content="A private Safari Golf partnership brief from Ni Biashara: app, website, Safari Index, agents, and community technology ecosystem." />
+  <meta property="og:description" content="A private premium partner brief for Safari Golf leadership: founder journey, product evolution, artifact system, and the case for Ni Biashara as the right technology partner." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="assets/golf-safari-landing-desktop.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,750;9..144,900&family=Instrument+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Instrument+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
   <style>
     :root{
-      --black:#070806;
-      --charcoal:#10110f;
-      --card:#171713;
-      --cream:#f3ead7;
-      --cream-2:#d9cfbb;
-      --muted:#b2a895;
-      --green:#153524;
-      --green-2:#1d4a30;
+      --bg:#090805;
+      --bg-2:#11100c;
+      --panel:#181610;
+      --panel-2:#211d15;
+      --panel-3:#2a2419;
+      --paper:#f1e7d1;
+      --paper-2:#d9cdb3;
+      --paper-3:#bcae90;
+      --ink:#1f180d;
       --gold:#c9a84c;
-      --gold-2:#ead79f;
-      --line:rgba(234,215,159,.16);
-      --white:#fffaf0;
-      --mono:'JetBrains Mono',ui-monospace,monospace;
+      --gold-2:#e4c97d;
+      --gold-3:#8d6d2d;
+      --ember:#9d6a2b;
+      --line:rgba(228,201,125,.17);
+      --line-2:rgba(255,255,255,.08);
+      --shadow:0 30px 90px rgba(0,0,0,.42);
+      --max:1280px;
       --sans:'Instrument Sans',system-ui,sans-serif;
       --serif:'Fraunces',Georgia,serif;
-      --max:1180px;
+      --mono:'JetBrains Mono',ui-monospace,monospace;
+      --nav-h:78px;
     }
+
     *{box-sizing:border-box}
-    html{scroll-behavior:smooth;background:var(--black);color:var(--cream);font-family:var(--sans);-webkit-font-smoothing:antialiased}
-    body{margin:0;overflow-x:hidden;background:
-      radial-gradient(900px 520px at 74% 8%,rgba(29,74,48,.28),transparent 60%),
-      radial-gradient(700px 420px at 9% 9%,rgba(201,168,76,.13),transparent 62%),
-      linear-gradient(180deg,#070806 0%,#0b0c0a 44%,#070806 100%)}
-    a{color:inherit;text-decoration:none}
+    html{scroll-behavior:smooth;background:var(--bg);color:var(--paper);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+    body{margin:0;background:
+      radial-gradient(1200px 680px at 12% 0%, rgba(201,168,76,.08), transparent 62%),
+      radial-gradient(900px 540px at 88% 8%, rgba(157,106,43,.14), transparent 58%),
+      linear-gradient(180deg, #070604 0%, #0b0a07 24%, #090805 100%);
+      overflow-x:clip;
+      color:var(--paper);
+    }
     img{display:block;max-width:100%}
+    a{color:inherit;text-decoration:none}
     button,input,textarea{font:inherit}
 
-    .progress{position:fixed;top:0;left:0;height:2px;width:100%;transform:scaleX(0);transform-origin:left center;background:linear-gradient(90deg,var(--gold),var(--green-2),var(--gold-2));z-index:200}
-    .noise{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.32'/%3E%3C/svg%3E");mix-blend-mode:overlay}
+    .progress{position:fixed;top:0;left:0;width:100%;height:2px;transform:scaleX(0);transform-origin:left center;background:linear-gradient(90deg,var(--gold),var(--gold-2),#fff0c1);z-index:220}
+
+    .chapter-rail{position:fixed;left:clamp(10px,2vw,22px);top:50%;transform:translateY(-50%);z-index:120;display:flex;flex-direction:column;gap:14px}
+    .chapter-dot{display:flex;align-items:center;gap:10px;opacity:.45;transition:opacity .3s ease,transform .3s ease}
+    .chapter-dot::before{content:"";width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.22);flex-shrink:0}
+    .chapter-dot span{font:700 .54rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--paper-3);white-space:nowrap}
+    .chapter-dot.is-active{opacity:1;transform:translateX(3px)}
+    .chapter-dot.is-active::before{background:var(--gold);border-color:var(--gold)}
+    .chapter-dot.is-active span{color:var(--paper)}
+
+    .compass{position:fixed;right:clamp(12px,2vw,24px);bottom:clamp(16px,3vh,28px);z-index:125;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:999px;background:rgba(12,10,7,.72);border:1px solid rgba(255,255,255,.08);backdrop-filter:blur(14px) saturate(1.2);box-shadow:0 16px 40px rgba(0,0,0,.28)}
+    .compass svg{width:18px;height:18px;color:var(--gold-2);transition:transform .45s ease}
+    .compass b{font:700 .6rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--paper-2)}
+    .compass.is-horizontal svg{transform:rotate(90deg)}
+
     .shell{position:relative;z-index:1}
-    .container{max-width:var(--max);margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+    .container{max-width:var(--max);margin:0 auto;padding:0 clamp(20px,4vw,52px)}
 
-    .nav{position:fixed;top:0;left:0;right:0;z-index:120;padding:14px clamp(18px,4vw,44px);display:flex;justify-content:space-between;align-items:center;background:rgba(7,8,6,.62);backdrop-filter:blur(18px) saturate(1.25);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav{position:fixed;top:0;left:0;right:0;z-index:200;height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;padding:16px clamp(20px,4vw,52px);background:rgba(8,7,5,.66);border-bottom:1px solid rgba(255,255,255,.06);backdrop-filter:blur(16px) saturate(1.2)}
     .brand{display:flex;align-items:center;gap:12px;min-width:0}
-    .brand img{width:38px;height:38px;border-radius:50%;background:var(--cream);object-fit:cover;border:1px solid rgba(255,255,255,.16)}
-    .brand b{display:block;color:var(--white);font-size:.9rem;letter-spacing:-.02em;line-height:1}
-    .brand span{display:block;margin-top:4px;font:700 .56rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
-    .nav-links{display:flex;align-items:center;gap:22px;font:700 .68rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-    .nav-links a:hover{color:var(--cream)}
-    .nav-cta{padding:10px 16px;border-radius:999px;background:var(--cream);color:#10110f!important}
+    .brand img{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:var(--paper)}
+    .brand-copy{min-width:0}
+    .brand-copy strong{display:block;font:800 .92rem/1 var(--sans);letter-spacing:-.02em;color:#fff}
+    .brand-copy span{display:block;margin-top:4px;font:700 .56rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--paper-3)}
+    .nav-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+    .nav-links a{font:700 .66rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--paper-3);transition:color .24s ease}
+    .nav-links a:hover{color:var(--paper)}
+    .nav-links .nav-cta{padding:11px 16px;border-radius:999px;background:var(--paper);color:var(--ink);border:1px solid var(--paper)}
 
-    .hero{min-height:100svh;display:grid;align-items:center;padding:116px 0 54px;position:relative;overflow:hidden}
-    .hero-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(420px,.98fr);gap:clamp(30px,5vw,70px);align-items:center}
-    .kicker{font:700 .68rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2)}
-    h1{font-family:var(--serif);font-size:clamp(4rem,8.2vw,7.7rem);line-height:.84;letter-spacing:-.07em;margin:20px 0 22px;color:var(--white);max-width:9.6ch}
+    .hero{position:relative;min-height:100svh;padding-top:calc(var(--nav-h) + 34px);padding-bottom:40px;display:flex;align-items:center}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(380px,.95fr);gap:clamp(28px,5vw,68px);align-items:center}
+    .eyebrow{font:700 .66rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2)}
+    h1{margin:18px 0 20px;font-family:var(--serif);font-size:clamp(3.6rem,8vw,7.5rem);line-height:.84;letter-spacing:-.075em;color:#fff;max-width:9ch;text-wrap:pretty}
     h1 em{font-style:normal;color:var(--gold-2)}
-    .hero-copy{max-width:640px}
-    .hero-copy p{max-width:560px;margin:0 0 24px;color:var(--cream-2);font-size:clamp(1.02rem,1.3vw,1.17rem);line-height:1.55}
-    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:13px 22px;border:1px solid rgba(255,255,255,.14);font-weight:800;font-size:.84rem;letter-spacing:-.01em;transition:transform .22s ease,border-color .22s ease,background .22s ease}
-    .btn:hover{transform:translateY(-2px);border-color:rgba(234,215,159,.42)}
-    .btn-primary{background:var(--cream);color:#0b0c0a;border-color:var(--cream)}
-    .btn-dark{background:rgba(255,255,255,.035);color:var(--cream)}
+    .hero-copy p{margin:0 0 26px;max-width:580px;font-size:clamp(1.04rem,1.35vw,1.18rem);line-height:1.58;color:var(--paper-2)}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;border:1px solid rgba(255,255,255,.14);font:800 .82rem/1 var(--sans);letter-spacing:-.01em;transition:transform .22s ease,border-color .22s ease,background .22s ease,color .22s ease}
+    .btn:hover{transform:translateY(-2px);border-color:rgba(228,201,125,.44)}
+    .btn-primary{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+    .btn-secondary{background:rgba(255,255,255,.03);color:var(--paper)}
+    .hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}
+    .hero-meta span{display:inline-flex;align-items:center;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);font:700 .58rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--paper-2)}
+    .hero-note{max-width:620px;padding:18px 20px;border-radius:22px;background:rgba(255,255,255,.03);border:1px solid var(--line-2);box-shadow:0 18px 50px rgba(0,0,0,.2)}
+    .hero-note strong{display:block;font:800 .78rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--paper)}
+    .hero-note p{margin:10px 0 0;font-size:.95rem;line-height:1.55;color:var(--paper-3)}
+    .hero-outcomes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0 0;max-width:720px}
+    .hero-outcome{padding:18px 18px 20px;border-radius:20px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08)}
+    .hero-outcome small{display:block;font:700 .54rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2)}
+    .hero-outcome strong{display:block;margin-top:10px;font-size:1rem;line-height:1.12;color:#fff}
+    .hero-outcome span{display:block;margin-top:8px;font-size:.88rem;line-height:1.45;color:var(--paper-3)}
 
-    .relationship{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;margin-top:32px;max-width:600px}
-    .rel-card{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.025);border-radius:18px;padding:15px 16px;min-height:88px}
-    .rel-card small{font:700 .58rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-    .rel-card strong{display:block;margin-top:8px;font-family:var(--serif);font-size:1.42rem;line-height:.95;color:var(--cream)}
-    .rel-mark{width:84px;height:84px;border-radius:50%;background:var(--cream);padding:5px;box-shadow:0 18px 50px rgba(0,0,0,.34)}
+    .relationship{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;margin-top:28px;max-width:640px}
+    .rel-card{padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.08);min-height:90px}
+    .rel-card small{display:block;font:700 .56rem/1 var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--paper-3)}
+    .rel-card strong{display:block;margin-top:10px;font-family:var(--serif);font-size:1.45rem;line-height:.94;color:var(--paper)}
+    .rel-card span{display:block;margin-top:8px;font-size:.86rem;line-height:1.42;color:var(--paper-3)}
+    .rel-mark{width:90px;height:90px;border-radius:50%;padding:6px;background:var(--paper);box-shadow:0 20px 44px rgba(0,0,0,.35)}
     .rel-mark img{width:100%;height:100%;object-fit:contain;border-radius:50%}
 
-    .artifact{position:relative;border-radius:34px;min-height:690px;overflow:hidden;border:1px solid rgba(255,255,255,.08);background:#111;box-shadow:0 36px 90px rgba(0,0,0,.42)}
-    .artifact::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,8,6,.08),rgba(7,8,6,.78));pointer-events:none}
-    .artifact-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.66;filter:saturate(.86) contrast(1.08)}
-    .artifact-top{position:absolute;z-index:2;top:24px;left:24px;right:24px;display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
-    .nb-seal{width:76px;height:76px;border-radius:50%;background:var(--cream);padding:5px;box-shadow:0 16px 38px rgba(0,0,0,.35)}
-    .artifact-label{text-align:right;max-width:210px;font:700 .62rem/1.35 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--cream-2)}
-    .phones{position:absolute;z-index:2;inset:112px 0 118px;display:flex;align-items:center;justify-content:center}
-    .phone{position:absolute;width:min(46%,250px);aspect-ratio:390/844;border-radius:34px;overflow:hidden;border:1px solid rgba(255,255,255,.18);box-shadow:0 24px 60px rgba(0,0,0,.52);background:#000}
-    .phone img{width:100%;height:100%;object-fit:cover}
-    .phone.one{transform:translateX(-38%) rotate(-6deg);z-index:1}
-    .phone.two{transform:translateX(34%) rotate(5deg);z-index:2;width:min(50%,276px)}
-    .artifact-bottom{position:absolute;z-index:3;left:24px;right:24px;bottom:24px;height:1px;background:linear-gradient(90deg,transparent,rgba(234,215,159,.55),transparent)}
+    .hero-stage{position:relative;min-height:740px;border-radius:34px;overflow:hidden;border:1px solid rgba(255,255,255,.08);background:#100d08;box-shadow:var(--shadow)}
+    .hero-stage::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,6,4,.04),rgba(7,6,4,.8));pointer-events:none}
+    .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.54;filter:saturate(.82) contrast(1.02)}
+    .hero-crest{position:absolute;top:24px;left:24px;z-index:3;width:76px;height:76px;border-radius:50%;background:var(--paper);padding:5px;box-shadow:0 20px 38px rgba(0,0,0,.32)}
+    .hero-crest img{width:100%;height:100%;object-fit:contain;border-radius:50%}
+    .hero-stage-copy{position:absolute;top:26px;right:24px;z-index:3;max-width:240px;text-align:right}
+    .hero-stage-copy strong{display:block;font:800 .6rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--paper)}
+    .hero-stage-copy span{display:block;margin-top:8px;font-size:.82rem;line-height:1.42;color:var(--paper-2)}
+    .hero-desktop{position:absolute;left:56px;right:56px;bottom:54px;height:310px;z-index:1;border-radius:28px;overflow:hidden;border:1px solid rgba(255,255,255,.12);box-shadow:0 26px 70px rgba(0,0,0,.4)}
+    .hero-desktop img{width:100%;height:100%;object-fit:cover}
+    .device-stack{position:absolute;inset:118px 0 118px;z-index:2;display:flex;align-items:center;justify-content:center}
+    .device{position:absolute;width:min(44%,254px);aspect-ratio:390 / 844;border-radius:34px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.18);box-shadow:0 26px 70px rgba(0,0,0,.52)}
+    .device img{width:100%;height:100%;object-fit:cover}
+    .device.left{transform:translateX(-42%) rotate(-7deg)}
+    .device.right{transform:translateX(34%) rotate(6deg);width:min(48%,276px)}
+    .hero-badges{position:absolute;left:24px;right:24px;bottom:24px;z-index:3;display:flex;gap:10px;flex-wrap:wrap}
+    .hero-badges span{display:inline-flex;align-items:center;padding:9px 12px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);font:700 .58rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--paper-2)}
 
-    section{padding:clamp(72px,10vw,130px) 0;border-top:1px solid rgba(255,255,255,.055)}
-    .section-head{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:34px}
-    .section-head h2{font-family:var(--serif);font-size:clamp(2.7rem,5.8vw,5.8rem);line-height:.86;letter-spacing:-.055em;margin:12px 0 0;max-width:8.5ch;color:var(--white)}
-    .section-head p{max-width:460px;color:var(--muted);line-height:1.55;margin:0;font-size:1rem}
+    .section{padding:clamp(84px,11vw,140px) 0;border-top:1px solid rgba(255,255,255,.05)}
+    .section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,430px);gap:20px;align-items:end;margin-bottom:34px}
+    .section-head h2{margin:12px 0 0;font-family:var(--serif);font-size:clamp(2.7rem,6vw,5.7rem);line-height:.86;letter-spacing:-.06em;color:#fff;max-width:9ch;text-wrap:pretty}
+    .section-head p{margin:0;font-size:1rem;line-height:1.58;color:var(--paper-3);max-width:420px}
 
-    .demo{display:grid;grid-template-columns:minmax(320px,.9fr) minmax(0,1.1fr);gap:clamp(26px,4vw,56px);align-items:center}
-    .demo-stage{position:sticky;top:96px;min-height:620px;border-radius:34px;overflow:hidden;border:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg,#151612,#0b0c0a);display:grid;place-items:center;padding:38px;box-shadow:0 30px 80px rgba(0,0,0,.3)}
-    .demo-phone{width:min(100%,318px);aspect-ratio:390/844;border-radius:38px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.14);box-shadow:0 26px 70px rgba(0,0,0,.48)}
-    .demo-phone img{width:100%;height:100%;object-fit:cover}
-    .demo-list{display:grid;gap:12px}
-    .demo-item{appearance:none;text-align:left;width:100%;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.025);border-radius:24px;padding:22px 24px;color:var(--cream);cursor:pointer;transition:border-color .25s ease,background .25s ease,transform .25s ease}
-    .demo-item:hover,.demo-item.active{border-color:rgba(234,215,159,.34);background:rgba(234,215,159,.06);transform:translateY(-1px)}
-    .demo-item small{display:block;font:700 .62rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-2);margin-bottom:10px}
-    .demo-item strong{display:block;font-family:var(--serif);font-size:clamp(1.65rem,3vw,2.55rem);line-height:.9;letter-spacing:-.04em;color:var(--white)}
-    .demo-item span{display:block;margin-top:10px;max-width:560px;color:var(--muted);line-height:1.5;font-size:.96rem}
+    .manifesto{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(280px,.95fr);gap:18px;margin-top:34px}
+    .manifesto-quote{padding:32px;border-radius:30px;background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);box-shadow:0 24px 70px rgba(0,0,0,.22)}
+    .manifesto-quote p{margin:0;font-family:var(--serif);font-size:clamp(2rem,3.9vw,3.7rem);line-height:.92;letter-spacing:-.05em;color:#fff;max-width:14ch}
+    .manifesto-list{display:grid;gap:12px}
+    .manifesto-card{padding:22px;border-radius:24px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.08)}
+    .manifesto-card small{display:block;font:700 .58rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2)}
+    .manifesto-card strong{display:block;margin-top:10px;font-size:1.05rem;line-height:1.14;color:var(--paper)}
+    .manifesto-card span{display:block;margin-top:8px;font-size:.9rem;line-height:1.48;color:var(--paper-3)}
 
-    .bets{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-    .bet{position:relative;min-height:400px;border-radius:30px;overflow:hidden;border:1px solid rgba(255,255,255,.08);background:#111;padding:24px;display:flex;flex-direction:column;justify-content:space-between}
-    .bet::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,8,6,.2),rgba(7,8,6,.9));z-index:1}
-    .bet:nth-child(2)::before{background:linear-gradient(180deg,rgba(7,8,6,.08),rgba(7,8,6,.82))}
-    .bet img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.72;filter:saturate(.86) contrast(1.05)}
-    .bet>*:not(img){position:relative;z-index:2}
-    .bet small{font:700 .62rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-2)}
-    .bet h3{margin:0;font-family:var(--serif);font-size:clamp(2rem,3vw,3.1rem);line-height:.88;letter-spacing:-.045em;color:var(--white)}
-    .bet p{margin:12px 0 0;color:var(--cream-2);line-height:1.48;font-size:.98rem;max-width:28ch}
+    .hz-zone{position:relative;background:#0a0906}
+    .hz-sticky{position:sticky;top:0;height:100svh;overflow:hidden}
+    .hz-track{display:flex;height:100%;will-change:transform;align-items:stretch;gap:clamp(16px,1.6vw,26px);padding:0 clamp(18px,2vw,28px)}
+    .hz-panel{flex:0 0 min(1120px,92vw);height:100%;padding:calc(var(--nav-h) + 28px) 0 42px;display:flex;align-items:center}
+    .hz-panel-inner{width:100%;margin:0;display:grid;grid-template-columns:minmax(0,.95fr) minmax(320px,.9fr);gap:clamp(26px,4vw,48px);align-items:center;padding:clamp(24px,3vw,34px);border-radius:34px;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.016));border:1px solid rgba(255,255,255,.08);box-shadow:0 24px 70px rgba(0,0,0,.24)}
+    .hz-copy small{display:block;font:700 .6rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2)}
+    .hz-copy h3{margin:18px 0 14px;font-family:var(--serif);font-size:clamp(2.9rem,5.8vw,5.6rem);line-height:.86;letter-spacing:-.06em;color:#fff;max-width:8ch;text-wrap:pretty}
+    .hz-copy p{margin:0;max-width:32rem;font-size:1.02rem;line-height:1.58;color:var(--paper-2)}
+    .hz-takeaway{margin-top:20px;display:inline-flex;align-items:center;padding:10px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);font:700 .6rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--paper)}
+    .hz-media{position:relative;min-height:560px;border-radius:34px;overflow:hidden;border:1px solid rgba(255,255,255,.1);background:linear-gradient(180deg,#14110c,#0d0c09);box-shadow:var(--shadow);display:grid;place-items:center;padding:36px}
+    .hz-media.desktop{padding:22px 22px 30px}
+    .hz-screen{width:min(100%,320px);aspect-ratio:390 / 844;border-radius:36px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.16);box-shadow:0 28px 80px rgba(0,0,0,.46)}
+    .hz-screen img,.hz-desktop img{width:100%;height:100%;object-fit:cover}
+    .hz-desktop{width:min(100%,860px);aspect-ratio:16 / 10;border-radius:26px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.14);box-shadow:0 28px 80px rgba(0,0,0,.38)}
+    .hz-floating-note{position:absolute;left:24px;bottom:22px;max-width:260px;padding:14px 16px;border-radius:18px;background:rgba(10,8,5,.76);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(10px)}
+    .hz-floating-note strong{display:block;font:800 .6rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--paper)}
+    .hz-floating-note span{display:block;margin-top:8px;font-size:.86rem;line-height:1.42;color:var(--paper-3)}
+    .hz-progress{position:absolute;left:0;right:0;bottom:0;height:2px;background:rgba(255,255,255,.05);z-index:10}
+    .hz-progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold-2),#fff0c1)}
+    .hz-caption{position:absolute;right:24px;top:calc(var(--nav-h) + 18px);z-index:8;font:700 .58rem/1 var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--paper-3)}
 
-    .proof{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-    .proof-panel{border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.025);border-radius:30px;padding:28px;min-height:310px;display:flex;flex-direction:column;justify-content:space-between}
-    .proof-panel h3{font-family:var(--serif);font-size:clamp(2.25rem,4vw,4.4rem);line-height:.86;letter-spacing:-.055em;margin:0;color:var(--white);max-width:8ch}
-    .proof-panel p{margin:18px 0 0;color:var(--muted);line-height:1.55;max-width:520px}
-    .proof-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-    .chip{border:1px solid rgba(234,215,159,.18);border-radius:999px;padding:9px 12px;color:var(--cream-2);font:700 .64rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.025)}
+    .artifact-layout{display:grid;grid-template-columns:minmax(340px,.92fr) minmax(0,1.08fr);gap:clamp(24px,4vw,60px);align-items:start}
+    .artifact-stage{position:sticky;top:calc(var(--nav-h) + 24px)}
+    .artifact-frame{position:relative;border-radius:34px;overflow:hidden;border:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg,#17130d,#0f0c08);box-shadow:var(--shadow);padding:28px}
+    .artifact-screen{width:min(100%,360px);margin:0 auto;aspect-ratio:390 / 844;border-radius:38px;overflow:hidden;background:#000;border:1px solid rgba(255,255,255,.15);box-shadow:0 28px 80px rgba(0,0,0,.42)}
+    .artifact-screen img{width:100%;height:100%;object-fit:cover}
+    .artifact-meta{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.07)}
+    .artifact-meta small{display:block;font:700 .56rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2)}
+    .artifact-meta strong{display:block;margin-top:10px;font-family:var(--serif);font-size:2rem;line-height:.94;letter-spacing:-.04em;color:#fff}
+    .artifact-meta p{margin:10px 0 0;font-size:.96rem;line-height:1.52;color:var(--paper-3);max-width:36ch}
+    .artifact-steps{display:grid;gap:14px}
+    .artifact-step{padding:22px 22px 24px;border-radius:24px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.08);transition:border-color .22s ease,background .22s ease,transform .22s ease;cursor:pointer}
+    .artifact-step small{display:block;font:700 .58rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--paper-3)}
+    .artifact-step h3{margin:12px 0 8px;font-size:1.28rem;line-height:1.04;color:var(--paper)}
+    .artifact-step p{margin:0;font-size:.95rem;line-height:1.5;color:var(--paper-3)}
+    .artifact-step em{display:block;margin-top:10px;font-style:normal;font:700 .62rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-2)}
+    .artifact-step.is-active{border-color:rgba(228,201,125,.34);background:rgba(228,201,125,.06);transform:translateY(-2px)}
 
-    .contact{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;padding:48px;border-radius:34px;background:var(--cream);color:#111;border:1px solid rgba(255,255,255,.08)}
-    .contact h2{font-family:var(--serif);font-size:clamp(2.9rem,6vw,6.5rem);line-height:.82;letter-spacing:-.06em;margin:0;max-width:8.5ch}
-    .contact p{margin:18px 0 0;max-width:560px;color:#4a4337;line-height:1.5}
-    .contact .btn{background:#111;color:var(--cream);border-color:#111;white-space:nowrap}
+    .proof-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(320px,.88fr);gap:clamp(18px,3vw,26px);align-items:start}
+    .proof-hero{padding:34px;border-radius:34px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);box-shadow:0 24px 70px rgba(0,0,0,.22)}
+    .proof-hero small{display:block;font:700 .6rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2)}
+    .proof-hero h3{margin:16px 0 14px;font-family:var(--serif);font-size:clamp(2.4rem,4.8vw,4.8rem);line-height:.86;letter-spacing:-.06em;color:#fff;max-width:10ch}
+    .proof-hero p{margin:0;max-width:600px;font-size:1.02rem;line-height:1.58;color:var(--paper-2)}
+    .proof-rail{display:grid;gap:14px}
+    .proof-card{padding:24px;border-radius:24px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.08)}
+    .proof-card small{display:block;font:700 .56rem/1 var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--paper-3)}
+    .proof-card strong{display:block;margin-top:12px;font-size:1.15rem;line-height:1.12;color:#fff}
+    .proof-card p{margin:10px 0 0;font-size:.94rem;line-height:1.52;color:var(--paper-3)}
+    .proof-band{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px}
+    .proof-band span{display:inline-flex;align-items:center;padding:10px 12px;border-radius:999px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.09);font:700 .58rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--paper-2)}
 
-    footer{padding:26px 0;color:var(--muted);font:700 .62rem/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;border-top:1px solid rgba(255,255,255,.055)}
-    .footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    .close-card{padding:42px;border-radius:38px;background:var(--paper);color:var(--ink);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;box-shadow:0 28px 80px rgba(0,0,0,.28)}
+    .close-card small{display:block;font:700 .62rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#6f5a2a}
+    .close-card h2{margin:16px 0 0;font-family:var(--serif);font-size:clamp(2.9rem,6vw,6.4rem);line-height:.82;letter-spacing:-.07em;max-width:8.5ch;text-wrap:pretty}
+    .close-card p{margin:18px 0 0;max-width:580px;font-size:1rem;line-height:1.56;color:#564a34}
+    .close-actions{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+    .close-actions .btn{background:#14110b;color:var(--paper);border-color:#14110b}
+    .close-actions .btn.alt{background:transparent;color:#14110b;border-color:rgba(20,17,11,.18)}
 
-    @media (max-width:980px){
-      .hero-grid,.demo,.proof,.contact{grid-template-columns:1fr}
-      .artifact{min-height:620px}.demo-stage{position:relative;top:auto;min-height:auto}.bets{grid-template-columns:1fr}.section-head{display:grid}.section-head p{max-width:620px}.contact{padding:30px}
+    footer{padding:28px 0 36px;border-top:1px solid rgba(255,255,255,.05)}
+    .footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font:700 .6rem/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--paper-3)}
+
+    [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+    [data-reveal].is-visible{opacity:1;transform:none}
+
+    @media (max-width:1100px){
+      .hero-grid,.manifesto,.proof-grid,.artifact-layout,.section-head,.close-card{grid-template-columns:1fr}
+      .relationship{grid-template-columns:1fr;max-width:100%}
+      .rel-mark{margin:0 auto;order:-1}
+      .hero-stage{min-height:640px}
+      .hero-desktop{left:24px;right:24px;height:220px;bottom:24px}
+      .device-stack{inset:110px 0 180px}
+      .close-actions{justify-content:flex-start}
+      .chapter-rail{display:none}
     }
-    @media (max-width:680px){
-      .nav{align-items:flex-start}.nav-links a:not(.nav-cta){display:none}.brand img{width:34px;height:34px}
-      .hero{padding-top:96px}.relationship{grid-template-columns:1fr}.rel-mark{margin:0 auto;order:-1}.artifact{min-height:560px}.phone{width:190px}.phone.two{width:210px}.section-head h2{max-width:100%}.demo-stage{padding:24px}.contact .btn{width:100%}
+
+    @media (max-width:820px){
+      .nav{height:auto;min-height:var(--nav-h);align-items:flex-start}
+      .nav-links a:not(.nav-cta){display:none}
+      .hero{padding-top:calc(var(--nav-h) + 30px)}
+      h1{max-width:11ch}
+      .hero-stage{min-height:560px}
+      .hero-outcomes{grid-template-columns:1fr}
+      .device{width:190px;border-radius:28px}
+      .device.right{width:210px}
+      .hero-stage-copy{max-width:180px}
+      .hz-track{gap:14px;padding:0 14px}
+      .hz-panel{flex-basis:96vw;padding:calc(var(--nav-h) + 28px) 0 34px}
+      .hz-panel-inner{grid-template-columns:1fr;align-items:start}
+      .hz-media{min-height:480px;padding:22px}
+      .hz-copy h3,.proof-hero h3,.section-head h2{max-width:100%}
+      .artifact-stage{position:relative;top:auto}
+      .manifesto-quote p{max-width:100%}
+      .close-card{padding:32px}
+      .compass{padding:9px 12px}
     }
-    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.demo-item{transition:none!important}}
+
+    @media (max-width:640px){
+      .brand img{width:34px;height:34px}
+      .brand-copy strong{font-size:.84rem}
+      .hero-copy p{font-size:1rem}
+      .hero-actions,.close-actions{display:grid}
+      .hero-meta{margin-bottom:14px}
+      .btn{width:100%}
+      .hero-stage{min-height:520px}
+      .hero-crest{width:62px;height:62px;top:18px;left:18px}
+      .hero-stage-copy{top:18px;right:18px;font-size:.76rem}
+      .hero-badges{left:18px;right:18px;bottom:18px}
+      .device-stack{inset:84px 0 168px}
+      .device.left{transform:translateX(-32%) rotate(-6deg)}
+      .device.right{transform:translateX(30%) rotate(5deg)}
+      .hero-desktop{display:none}
+      .manifesto-quote,.proof-hero,.proof-card,.artifact-step,.close-card{border-radius:26px}
+      .artifact-frame{padding:20px}
+      .artifact-meta strong{font-size:1.7rem}
+      .compass b{font-size:.55rem}
+    }
+
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      [data-reveal]{opacity:1;transform:none;transition:none}
+      .btn,.artifact-step,.chapter-dot,.compass svg{transition:none}
+      .hz-track{transform:none !important}
+      .hz-zone{height:auto !important}
+      .hz-sticky{position:relative;height:auto}
+      .hz-panel{height:auto;min-height:auto}
+      .hz-progress{display:none}
+    }
   </style>
 </head>
 <body>
-  <div class="progress" id="progress"></div><div class="noise"></div>
+  <div class="progress" id="progress"></div>
+  <div class="chapter-rail" aria-hidden="true">
+    <a class="chapter-dot is-active" href="#opening" data-target="opening"><span>Opening</span></a>
+    <a class="chapter-dot" href="#journey" data-target="journey"><span>Journey</span></a>
+    <a class="chapter-dot" href="#artifacts" data-target="artifacts"><span>Artifacts</span></a>
+    <a class="chapter-dot" href="#safari" data-target="safari"><span>Safari Golf</span></a>
+    <a class="chapter-dot" href="#proof"><span>Proof</span></a>
+    <a class="chapter-dot" href="#next"><span>Next Step</span></a>
+  </div>
+  <div class="compass" id="compass" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"></path><path d="M7 10l5-5 5 5"></path></svg>
+    <b id="compass-label">Down</b>
+  </div>
+
   <div class="shell">
     <nav class="nav" aria-label="Main">
-      <a class="brand" href="#top" aria-label="Ni Biashara and Golf Safari partnership brief">
+      <a class="brand" href="#opening" aria-label="Ni Biashara and Golf Safari partnership brief">
         <img src="assets/ni-biashara-official-logo-512.png" alt="Ni Biashara" />
-        <span><b>Ni Biashara × Golf Safari</b><span>Technology partnership brief</span></span>
+        <div class="brand-copy">
+          <strong>Ni Biashara × Golf Safari</strong>
+          <span>Technology partnership brief</span>
+        </div>
       </a>
       <div class="nav-links">
-        <a href="#experience">Experience</a>
-        <a href="#ecosystem">Ecosystem</a>
-        <a href="#proof">Proof</a>
+        <a href="#journey">Journey</a>
+        <a href="#artifacts">Artifacts</a>
+        <a href="#safari">Safari Golf</a>
+        <a href="#proof">Why us</a>
         <a class="nav-cta" href="#next">Next step</a>
       </div>
     </nav>
 
-    <main id="top">
-      <section class="hero container">
+    <main>
+      <section class="hero container" id="opening" data-chapter="Opening">
         <div class="hero-grid">
-          <div class="hero-copy">
-            <div class="kicker">For DK / Safari Golf leadership</div>
-            <h1>A digital standard for <em>Safari Golf.</em></h1>
-            <p>Golf Safari is my app. Safari Golf is your community. The pitch: turn the app, site, data, and AI layer into one governed asset for games, tournaments, 19th Hole culture, sponsors, clubs, and travel.</p>
+          <div class="hero-copy" data-reveal>
+            <div class="eyebrow">For DK / Safari Golf leadership</div>
+            <div class="hero-meta">
+              <span>Private partnership brief</span>
+              <span>Built from real Golf Safari artifacts</span>
+              <span>Ni Biashara proposed as official technology partner</span>
+            </div>
+            <h1>Golf Safari already has the <em>feel.</em> Safari Golf deserves the system.</h1>
+            <p>This is the partnership case: make Ni Biashara the official technology partner for Safari Golf, using a working native product with real taste as the foundation for the organization’s digital front door, tournament system, identity layer, community memory, and premium growth.</p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#experience">View the experience</a>
-              <a class="btn btn-dark" href="https://golfsafari.net" target="_blank" rel="noreferrer">Open GolfSafari.net</a>
+              <a class="btn btn-primary" href="#journey">Enter the journey</a>
+              <a class="btn btn-secondary" href="https://golfsafari.net" target="_blank" rel="noreferrer">Open GolfSafari.net</a>
             </div>
-            <div class="relationship" aria-label="Relationship model">
-              <div class="rel-card"><small>Product</small><strong>Golf Safari</strong></div>
-              <div class="rel-mark"><img src="assets/ni-biashara-official-logo-512.png" alt="Ni Biashara LLC" /></div>
-              <div class="rel-card"><small>Community</small><strong>Safari Golf</strong></div>
+            <div class="hero-note">
+              <strong>What this pitch is saying</strong>
+              <p>The product is already real. The design language is already distinct. The next move is not a generic website refresh. It is appointing one accountable technology lane to protect the Golf Safari feel while building the official Safari Golf standard around it.</p>
+            </div>
+            <div class="hero-outcomes" aria-label="Executive outcomes">
+              <article class="hero-outcome">
+                <small>Outcome 01</small>
+                <strong>One official front door</strong>
+                <span>A recognizable daily home for rounds, schedules, announcements, and player energy.</span>
+              </article>
+              <article class="hero-outcome">
+                <small>Outcome 02</small>
+                <strong>Tournament operations that feel serious</strong>
+                <span>Weekly play, hosted events, and chapter rhythm stop feeling patched together.</span>
+              </article>
+              <article class="hero-outcome">
+                <small>Outcome 03</small>
+                <strong>Member identity with trust built in</strong>
+                <span>Progress, recognition, and belonging become part of the official Safari Golf experience.</span>
+              </article>
+              <article class="hero-outcome">
+                <small>Outcome 04</small>
+                <strong>Sponsor-ready premium surfaces</strong>
+                <span>Partner storytelling, destination moments, and premium layers grow from one coherent system.</span>
+              </article>
+            </div>
+            <div class="relationship" aria-label="Partnership model">
+              <div class="rel-card">
+                <small>Product</small>
+                <strong>Golf Safari</strong>
+                <span>A working native artifact set with its own voice, rhythm, and golf culture.</span>
+              </div>
+              <div class="rel-mark"><img src="assets/ni-biashara-official-logo-512.png" alt="Ni Biashara" /></div>
+              <div class="rel-card">
+                <small>Community</small>
+                <strong>Safari Golf</strong>
+                <span>The organization, the field, the chapters, the sponsor story, and the future home.</span>
+              </div>
             </div>
           </div>
 
-          <div class="artifact" aria-label="Golf Safari product artifact">
-            <img class="artifact-bg" src="assets/golf-safari-course.jpg" alt="Golf course at sunrise" />
-            <div class="artifact-top">
-              <img class="nb-seal" src="assets/ni-biashara-official-logo-512.png" alt="Ni Biashara" />
-              <div class="artifact-label">Ni Biashara craft, Golf Safari world</div>
+          <div class="hero-stage" data-reveal>
+            <img class="hero-bg" src="assets/golf-safari-course.jpg" alt="Golf course at sunrise" />
+            <div class="hero-crest"><img src="assets/ni-biashara-official-logo-512.png" alt="Ni Biashara official seal" /></div>
+            <div class="hero-stage-copy">
+              <strong>Official technology lane</strong>
+              <span>Protect the product taste. Expand the operating surface. Give Safari Golf a digital standard that feels official.</span>
             </div>
-            <div class="phones">
-              <div class="phone one"><img src="assets/golf-safari-live-mobile.png" alt="Golf Safari mobile app screen" /></div>
-              <div class="phone two"><img src="assets/golf-safari-compete.png" alt="Golf Safari compete screen" /></div>
+            <div class="device-stack" aria-label="Golf Safari product stack">
+              <figure class="device left"><img src="assets/review/today-review.png" alt="Golf Safari Morning Wire screen" /></figure>
+              <figure class="device right"><img src="assets/review/compete-review.png" alt="Golf Safari tournament program screen" /></figure>
             </div>
-            <div class="artifact-bottom">
-              
+            <figure class="hero-desktop"><img src="assets/golf-safari-landing-desktop.png" alt="Golf Safari web front door" /></figure>
+            <div class="hero-badges">
+              <span>Morning Wire</span>
+              <span>Yardage Book</span>
+              <span>Tournament Program</span>
+              <span>Record Book</span>
+              <span>19th Hole</span>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="experience" class="container">
-        <div class="section-head">
-          <div><div class="kicker">Scrollable app experience</div><h2>Show the product. Then make the case.</h2></div>
-          <p>Existing app screens do the heavy lifting. The pitch just frames the experience Safari Golf can own and scale.</p>
-        </div>
-        <div class="demo">
-          <div class="demo-stage">
-            <div class="demo-phone"><img id="demo-screen" src="assets/golf-safari-today.png" alt="Golf Safari app preview" /></div>
+      <section class="section container" data-chapter="Thesis">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow">The core thesis</div>
+            <h2>This is not a concept deck. It is a working standard learning its own shape.</h2>
           </div>
-          <div class="demo-list" role="tablist" aria-label="Golf Safari experience chapters">
-            <button class="demo-item active" data-img="assets/golf-safari-today.png" type="button"><small>01 / Today</small><strong>Orient the player.</strong><span>The round and next move are clear before the first tee.</span></button>
-            <button class="demo-item" data-img="assets/golf-safari-compete.png" type="button"><small>02 / Compete</small><strong>Structure the game.</strong><span>Tournaments, skins, fields, and check-ins get one serious home.</span></button>
-            <button class="demo-item" data-img="assets/golf-safari-live-mobile.png" type="button"><small>03 / 19th Hole</small><strong>Carry the story.</strong><span>Recaps, rivalries, memories, and rematches stay with the community.</span></button>
-            <button class="demo-item" data-img="assets/golf-safari-today.png" type="button"><small>04 / Safari Index</small><strong>Represent by numbers.</strong><span>A trusted identity score for better games, sponsors, clubs, and chapters.</span></button>
+          <p>What matters is not that a golf app exists. What matters is that it already feels like golf — and that the organization now has a chance to turn that feeling into an official digital home.</p>
+        </div>
+        <div class="manifesto">
+          <div class="manifesto-quote" data-reveal>
+            <p>From one golfer, one hole, and one decisive screen… to a premium, identity-rich, community-ready golf product world.</p>
           </div>
-        </div>
-      </section>
-
-      <section id="ecosystem" class="container">
-        <div class="section-head">
-          <div><div class="kicker">The ecosystem</div><h2>Three bets. One operating layer.</h2></div>
-          <p>Build the standard first. Add premium integrations when demand makes them obvious.</p>
-        </div>
-        <div class="bets">
-          <article class="bet"><img src="assets/golf-safari-course.jpg" alt="Golf course" /><small>Identity</small><div><h3>Safari Index</h3><p>Handicap plus participation, reliability, teammate trust, and 19th Hole signal.</p></div></article>
-          <article class="bet"><img src="assets/golf-safari-landing-desktop.png" alt="Golf Safari website" /><small>Assistance</small><div><h3>AI caddie + agents</h3><p>WhatsApp-native help for tournaments, pairings, reminders, and organizer load.</p></div></article>
-          <article class="bet"><img src="assets/golf-safari-compete.png" alt="Golf Safari compete screen" /><small>Expansion</small><div><h3>Managed experiences</h3><p>Trips, hotels, rentals, VIP layers, and sponsor-ready community data.</p></div></article>
-        </div>
-      </section>
-
-      <section id="proof" class="container">
-        <div class="proof">
-          <div class="proof-panel">
-            <div><div class="kicker">Why Ni Biashara</div><h3>Builder taste plus enterprise range.</h3><p>Microsoft, AWS, TikTok, cloud, data, AI, and agentic systems — grounded by lived golf culture.</p></div>
-            <div class="proof-row"><span class="chip">Microsoft</span><span class="chip">AWS</span><span class="chip">TikTok</span><span class="chip">Data + AI</span><span class="chip">Agents</span></div>
-          </div>
-          <div class="proof-panel">
-            <div><div class="kicker">Already operating</div><h3>Not a blank-sheet promise.</h3><p>Golf Safari is live. Ni Biashara is already shipping websites, operator products, WhatsApp systems, and AI-enabled tools.</p></div>
-            <div class="proof-row"><span class="chip">M&amp;M African Kitchen</span><span class="chip">Cate's Kitchen</span><span class="chip">Get Me Dallas</span></div>
+          <div class="manifesto-list">
+            <article class="manifesto-card" data-reveal>
+              <small>What exists now</small>
+              <strong>A real native product artifact — not a sketch, not a promise, not a moodboard.</strong>
+              <span>The screens shown here are real Golf Safari surfaces and product-history frames, not invented stand-ins.</span>
+            </article>
+            <article class="manifesto-card" data-reveal>
+              <small>Why it matters</small>
+              <strong>The product already understands ritual, rivalry, status, and golf culture.</strong>
+              <span>That is what makes the partner opportunity bigger than a normal software build.</span>
+            </article>
+            <article class="manifesto-card" data-reveal>
+              <small>The ask</small>
+              <strong>Appoint one accountable partner to carry the product taste into Safari Golf’s official digital standard.</strong>
+              <span>That is the lane Ni Biashara is built to own across product, web, operations, and partner-facing surfaces.</span>
+            </article>
           </div>
         </div>
       </section>
 
-      <section id="next" class="container">
-        <div class="contact">
-          <div><div class="kicker" style="color:#5d512f">Next step</div><h2>Let’s make it official.</h2><p>Questions, concerns, or the next conversation can come straight to me.</p></div>
-          <a class="btn" href="mailto:twe@nibiashara.biz?subject=Golf%20Safari%20Technology%20Partnership">Email twe@nibiashara.biz</a>
+      <section class="hz-zone" id="journey" data-chapter="Journey" data-axis="horizontal">
+        <div class="hz-sticky">
+          <div class="hz-caption">Founder journey / product evolution</div>
+          <div class="hz-track">
+            <article class="hz-panel">
+              <div class="hz-panel-inner">
+                <div class="hz-copy">
+                  <small>Phase 01 / The caddie</small>
+                  <h3>Start with one golfer, one hole, one decision.</h3>
+                  <p>The first strong version was intimate and precise. Wind, club, lie, pin. It proved the product could feel helpful before it tried to feel big.</p>
+                  <div class="hz-takeaway">Utility became believable first</div>
+                </div>
+                <div class="hz-media">
+                  <figure class="hz-screen"><img src="assets/history/home-v1.png" alt="Early Golf Safari round screen" /></figure>
+                  <div class="hz-floating-note"><strong>What changed</strong><span>Golf Safari began as a focused golf companion — calm, tactical, and shot-by-shot.</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="hz-panel">
+              <div class="hz-panel-inner">
+                <div class="hz-copy">
+                  <small>Phase 02 / The field</small>
+                  <h3>Competition arrived. The app had to organize people, not just play.</h3>
+                  <p>Join. Check in. Play. Lounge. The product widened from individual help into a real event surface for weekly golf, live fields, and structured participation.</p>
+                  <div class="hz-takeaway">A golfer tool started becoming an organization tool</div>
+                </div>
+                <div class="hz-media">
+                  <figure class="hz-screen"><img src="assets/history/home-v2.png" alt="Golf Safari compete history screen" /></figure>
+                  <div class="hz-floating-note"><strong>Partner signal</strong><span>Once the field enters the picture, product taste alone is not enough. The system has to hold real community rhythm.</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="hz-panel">
+              <div class="hz-panel-inner">
+                <div class="hz-copy">
+                  <small>Phase 03 / The player</small>
+                  <h3>The golfer stopped being anonymous. Identity became part of the product.</h3>
+                  <p>Safari Index, local pride, trend, stamp, archetype. The product learned that progress and status are not side details — they are part of why the community comes back.</p>
+                  <div class="hz-takeaway">Software started carrying belonging</div>
+                </div>
+                <div class="hz-media">
+                  <figure class="hz-screen"><img src="assets/history/home-v3.png" alt="Golf Safari player profile history screen" /></figure>
+                  <div class="hz-floating-note"><strong>Why it matters</strong><span>Identity is what opens the door to trust, tiers, recognition, and eventually sponsorship and premium layers.</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="hz-panel">
+              <div class="hz-panel-inner">
+                <div class="hz-copy">
+                  <small>Phase 04 / The ritual</small>
+                  <h3>The home screen became a daily briefing, not a dashboard.</h3>
+                  <p>Rivalry, position, field size, next action, coaching tone. The product moved from generic sports UI into a repeatable ritual — the kind of thing people recognize as theirs.</p>
+                  <div class="hz-takeaway">The day itself became the product moment</div>
+                </div>
+                <div class="hz-media">
+                  <figure class="hz-screen"><img src="assets/history/home-v4.png" alt="Golf Safari Today history screen" /></figure>
+                  <div class="hz-floating-note"><strong>Turning point</strong><span>This is where Golf Safari stopped feeling like a feature set and started feeling like a world.</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="hz-panel">
+              <div class="hz-panel-inner">
+                <div class="hz-copy">
+                  <small>Phase 05 / The artifact system</small>
+                  <h3>Now every surface has a job, a mood, and a reason to exist.</h3>
+                  <p>Morning Wire. Yardage Book. Tournament Program. Record Book. Locker Room. 19th Hole. This is the current product language — and the strongest argument that the organization deserves an equally serious digital home.</p>
+                  <div class="hz-takeaway">From app screens to golf artifacts</div>
+                </div>
+                <div class="hz-media desktop">
+                  <figure class="hz-desktop"><img src="assets/golf-safari-landing-desktop.png" alt="Golf Safari current web front door" /></figure>
+                  <div class="hz-floating-note"><strong>The partner opportunity</strong><span>The app now has enough point of view to become the center of a broader Safari Golf digital standard.</span></div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="hz-progress"><div class="hz-progress-fill"></div></div>
+        </div>
+      </section>
+
+      <section class="section container" id="artifacts" data-chapter="Artifacts">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow">Current product language</div>
+            <h2>The app stopped behaving like tabs. It became golf artifacts.</h2>
+          </div>
+          <p>Each surface now carries a distinct job and mood. That matters because Safari Golf does not need generic software. It needs a digital experience that already speaks the culture back to its own people.</p>
+        </div>
+
+        <div class="artifact-layout">
+          <div class="artifact-stage" data-reveal>
+            <div class="artifact-frame">
+              <figure class="artifact-screen"><img id="artifact-image" src="assets/review/today-review.png" alt="Golf Safari artifact screen preview" /></figure>
+              <div class="artifact-meta">
+                <small>Current native artifact</small>
+                <strong id="artifact-title">The Morning Wire</strong>
+                <p id="artifact-copy">A live daily briefing that turns the next round into a ritual: context, rivalry, field state, and the next move before the first tee.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="artifact-steps">
+            <article class="artifact-step is-active" data-image="assets/review/today-review.png" data-title="The Morning Wire" data-copy="A live daily briefing that turns the next round into a ritual: context, rivalry, field state, and the next move before the first tee.">
+              <small>01 / Today</small>
+              <h3>The Morning Wire</h3>
+              <p>The day opens like a premium golf brief, not a generic home screen.</p>
+              <em>What it proves: daily ritual</em>
+            </article>
+            <article class="artifact-step" data-image="assets/review/round-review.png" data-title="The Yardage Book" data-copy="A round surface that behaves like golf hardware: tactical, tactile, and specific to the decision in front of the player.">
+              <small>02 / Round</small>
+              <h3>The Yardage Book</h3>
+              <p>Tactical help feels like golf equipment, not abstract sports software.</p>
+              <em>What it proves: on-course seriousness</em>
+            </article>
+            <article class="artifact-step" data-image="assets/review/compete-review.png" data-title="The Tournament Program" data-copy="Fields, check-in, event state, and club rhythm finally get a proper home with enough ceremony to feel official.">
+              <small>03 / Compete</small>
+              <h3>The Tournament Program</h3>
+              <p>Competition is framed like an event that matters — because it does.</p>
+              <em>What it proves: organizer value</em>
+            </article>
+            <article class="artifact-step" data-image="assets/review/progress-review.png" data-title="The Record Book" data-copy="Progress becomes visible, memorable, and collectible instead of disappearing into utility stats.">
+              <small>04 / Progress</small>
+              <h3>The Record Book</h3>
+              <p>Improvement gets a physical-feeling home, which makes identity and recognition easier to grow.</p>
+              <em>What it proves: return reason</em>
+            </article>
+            <article class="artifact-step" data-image="assets/review/you-review.png" data-title="The Locker Room" data-copy="Profile, status, home course, trend, and personal shape are treated as part of the world — not buried in settings.">
+              <small>05 / You</small>
+              <h3>The Locker Room</h3>
+              <p>The player becomes legible: not just a name, but a golf identity with local meaning.</p>
+              <em>What it proves: trust and belonging</em>
+            </article>
+            <article class="artifact-step" data-image="assets/review/nineteenth-hole-review.png" data-title="The 19th Hole" data-copy="The round survives the last putt. Memory, recap, rivalry, and social gravity all stay alive after play ends.">
+              <small>06 / After the round</small>
+              <h3>The 19th Hole</h3>
+              <p>Community memory becomes a product surface instead of an afterthought.</p>
+              <em>What it proves: culture retention</em>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="hz-zone" id="safari" data-chapter="Safari Golf" data-axis="horizontal">
+        <div class="hz-sticky">
+          <div class="hz-caption">What Safari Golf could officially own</div>
+          <div class="hz-track">
+            <article class="hz-panel">
+              <div class="hz-panel-inner">
+                <div class="hz-copy">
+                  <small>Safari Golf / Player front door</small>
+                  <h3>Own the first look of the day.</h3>
+                  <p>If Safari Golf wants a signature digital touchpoint, it should begin where the player begins: the daily brief, the live field, the next move, the feeling that today matters.</p>
+                  <div class="hz-takeaway">A recognizable daily home for the community</div>
+                </div>
+                <div class="hz-media">
+                  <figure class="hz-screen"><img src="assets/review/today-review.png" alt="Golf Safari Morning Wire current screen" /></figure>
+                  <div class="hz-floating-note"><strong>Use case</strong><span>Daily ritual. Live event framing. A better first touch than another feed or static schedule page.</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="hz-panel">
+              <div class="hz-panel-inner">
+                <div class="hz-copy">
+                  <small>Safari Golf / Tournament operations</small>
+                  <h3>Run events like they matter.</h3>
+                  <p>Join, check in, play, lounge, waitlist, league. When the tournament surface feels official, the organization feels official too.</p>
+                  <div class="hz-takeaway">Less chaos around participation and event rhythm</div>
+                </div>
+                <div class="hz-media">
+                  <figure class="hz-screen"><img src="assets/review/compete-review.png" alt="Golf Safari compete screen" /></figure>
+                  <div class="hz-floating-note"><strong>Use case</strong><span>Weekly opens, chapter games, hosted days, partner events, and sponsor-facing field moments.</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="hz-panel">
+              <div class="hz-panel-inner">
+                <div class="hz-copy">
+                  <small>Safari Golf / Community memory</small>
+                  <h3>Keep the story alive after the round.</h3>
+                  <p>The 19th Hole is where rivalry, recap, memory, and rematch energy stay attached to the community instead of vanishing when the score is entered.</p>
+                  <div class="hz-takeaway">A stronger social layer without turning into noisy social media</div>
+                </div>
+                <div class="hz-media">
+                  <figure class="hz-screen"><img src="assets/review/nineteenth-hole-review.png" alt="Golf Safari 19th Hole screen" /></figure>
+                  <div class="hz-floating-note"><strong>Use case</strong><span>Highlights, rematches, partner moments, clubhouse culture, and premium after-round storytelling.</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="hz-panel">
+              <div class="hz-panel-inner">
+                <div class="hz-copy">
+                  <small>Safari Golf / Trust and identity</small>
+                  <h3>Turn identity into trust.</h3>
+                  <p>Safari Index, progress, recognition, local belonging, and player shape can become part of how the community understands reputation and commitment.</p>
+                  <div class="hz-takeaway">A cleaner path to tiers, recognition, and premium membership value</div>
+                </div>
+                <div class="hz-media">
+                  <figure class="hz-screen"><img src="assets/review/you-review.png" alt="Golf Safari player identity screen" /></figure>
+                  <div class="hz-floating-note"><strong>Use case</strong><span>Trusted matchups, recognizable members, sponsor segmentation, club and chapter prestige lanes.</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article class="hz-panel">
+              <div class="hz-panel-inner">
+                <div class="hz-copy">
+                  <small>Safari Golf / Premium expansion</small>
+                  <h3>Open the premium layer without losing the golf feel.</h3>
+                  <p>Web front door, sponsor experiences, travel moments, partner storytelling, and chapter growth can all build on the product language already on screen instead of starting from scratch.</p>
+                  <div class="hz-takeaway">Product, community, and partner value finally pull in one direction</div>
+                </div>
+                <div class="hz-media desktop">
+                  <figure class="hz-desktop"><img src="assets/golf-safari-landing-desktop.png" alt="Golf Safari web experience" /></figure>
+                  <div class="hz-floating-note"><strong>Use case</strong><span>Official website, sponsor presentation surfaces, destination golf storytelling, and a cleaner path into premium experiences.</span></div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="hz-progress"><div class="hz-progress-fill"></div></div>
+        </div>
+      </section>
+
+      <section class="section container" id="proof" data-chapter="Proof">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="eyebrow">Why Ni Biashara</div>
+            <h2>Because the right partner is not just technical. The right partner protects the feel and governs the system.</h2>
+          </div>
+          <p>This is where Ni Biashara becomes the obvious choice: one accountable lane that can hold product taste, web surfaces, systems thinking, and execution discipline without flattening Golf Safari into generic software.</p>
+        </div>
+
+        <div class="proof-grid">
+          <div class="proof-hero" data-reveal>
+            <small>The strongest case</small>
+            <h3>If this is the standard for the pitch, imagine the standard for the organization.</h3>
+            <p>Ni Biashara is not showing up to decorate someone else’s app from a distance. We are showing up to protect what already feels special, then build the governed surfaces around it: the official front door, tournament operations layer, identity system, community memory, and premium partner-grade extensions Safari Golf deserves.</p>
+            <div class="proof-band">
+              <span>Official digital front door</span>
+              <span>Tournament operations layer</span>
+              <span>Identity + belonging system</span>
+              <span>Community memory</span>
+              <span>Sponsor-ready premium surfaces</span>
+            </div>
+          </div>
+          <div class="proof-rail">
+            <article class="proof-card" data-reveal>
+              <small>What you are approving</small>
+              <strong>One accountable technology lane across product feel, web surfaces, tournament operations, and organization-level digital infrastructure.</strong>
+              <p>Ni Biashara is not being asked to market around the app. We are being asked to make Safari Golf feel official without losing the product’s point of view.</p>
+            </article>
+            <article class="proof-card" data-reveal>
+              <small>Product taste</small>
+              <strong>We know how to preserve a point of view instead of sanding it down into generic sports software.</strong>
+              <p>Golf Safari already has a premium golf voice. The job is to expand the system without flattening the thing that makes it worth trusting.</p>
+            </article>
+            <article class="proof-card" data-reveal>
+              <small>Execution posture</small>
+              <strong>We do not stop at smart language. We turn strategy into working artifacts, operating surfaces, and verified build quality.</strong>
+              <p>That is how trust gets earned when the product is meant to represent a community, a club culture, and an organization standard.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="next" data-chapter="Next Step">
+        <div class="close-card" data-reveal>
+          <div>
+            <small>Next step</small>
+            <h2>Give Safari Golf its official digital standard.</h2>
+            <p>The immediate decision is simple: confirm Ni Biashara as the accountable technology partner, agree the first official surface, and move from product promise to organization standard without losing the Golf Safari feel that already works.</p>
+          </div>
+          <div class="close-actions">
+            <a class="btn" href="mailto:twe@nibiashara.biz?subject=Safari%20Golf%20Technology%20Partnership">Email twe@nibiashara.biz</a>
+            <a class="btn alt" href="https://golfsafari.net" target="_blank" rel="noreferrer">Open GolfSafari.net</a>
+          </div>
         </div>
       </section>
     </main>
 
-    <footer><div class="container footer-inner"><span>Ni Biashara LLC for Safari Golf leadership</span><span>GolfSafari.net</span></div></footer>
+    <footer>
+      <div class="container footer-inner">
+        <span>Private brief for DK and Safari Golf leadership</span>
+        <span>Built from real Golf Safari product history and current native artifacts</span>
+      </div>
+    </footer>
   </div>
+
   <script>
-    const progress=document.getElementById('progress');
-    const update=()=>{const h=document.documentElement.scrollHeight-window.innerHeight;progress.style.transform=`scaleX(${h>0?Math.min(scrollY/h,1):0})`};
-    update();addEventListener('scroll',update,{passive:true});addEventListener('resize',update);
-    const screen=document.getElementById('demo-screen');
-    document.querySelectorAll('.demo-item').forEach((btn)=>{
-      btn.addEventListener('click',()=>{
-        document.querySelectorAll('.demo-item').forEach(b=>b.classList.remove('active'));
-        btn.classList.add('active');
-        screen.src=btn.dataset.img;
+    const progressEl = document.getElementById('progress');
+    const chapterDots = [...document.querySelectorAll('.chapter-dot')];
+    const compass = document.getElementById('compass');
+    const compassLabel = document.getElementById('compass-label');
+    const sections = [...document.querySelectorAll('[data-chapter]')];
+    const hzZones = [...document.querySelectorAll('.hz-zone')];
+    const revealNodes = [...document.querySelectorAll('[data-reveal]')];
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function updatePageProgress(){
+      const total = document.documentElement.scrollHeight - window.innerHeight;
+      const ratio = total > 0 ? Math.min(Math.max(window.scrollY / total, 0), 1) : 0;
+      progressEl.style.transform = `scaleX(${ratio})`;
+    }
+
+    function layoutHorizontalZones(){
+      if(prefersReducedMotion) return;
+      hzZones.forEach(zone => {
+        const track = zone.querySelector('.hz-track');
+        const maxX = Math.max(0, track.scrollWidth - window.innerWidth);
+        zone.dataset.maxX = String(maxX);
+        zone.style.height = `${window.innerHeight + maxX}px`;
       });
+    }
+
+    function updateHorizontalZones(){
+      if(prefersReducedMotion) return false;
+      let inHorizontal = false;
+      hzZones.forEach(zone => {
+        const track = zone.querySelector('.hz-track');
+        const fill = zone.querySelector('.hz-progress-fill');
+        const rect = zone.getBoundingClientRect();
+        const maxX = Number(zone.dataset.maxX || 0);
+        const scrollable = Math.max(zone.offsetHeight - window.innerHeight, 1);
+        const progress = Math.min(Math.max(-rect.top / scrollable, 0), 1);
+        track.style.transform = `translate3d(${-progress * maxX}px,0,0)`;
+        if(fill) fill.style.width = `${progress * 100}%`;
+        if(rect.top <= 0 && rect.bottom >= window.innerHeight){
+          inHorizontal = true;
+        }
+      });
+      return inHorizontal;
+    }
+
+    function initChapterObserver(){
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(!entry.isIntersecting) return;
+          const id = entry.target.id;
+          chapterDots.forEach(dot => dot.classList.toggle('is-active', dot.dataset.target === id));
+        });
+      }, {rootMargin:'-38% 0px -46% 0px', threshold:0});
+      sections.forEach(section => obs.observe(section));
+    }
+
+    function initReveals(){
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if(entry.isIntersecting){
+            entry.target.classList.add('is-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, {threshold:0.16});
+      revealNodes.forEach(node => obs.observe(node));
+    }
+
+    function initArtifactSteps(){
+      const steps = [...document.querySelectorAll('.artifact-step')];
+      const image = document.getElementById('artifact-image');
+      const title = document.getElementById('artifact-title');
+      const copy = document.getElementById('artifact-copy');
+      if(!steps.length) return;
+
+      const activate = (step) => {
+        steps.forEach(node => node.classList.toggle('is-active', node === step));
+        image.src = step.dataset.image;
+        image.alt = `${step.querySelector('h3').textContent} preview`;
+        title.textContent = step.dataset.title;
+        copy.textContent = step.dataset.copy;
+      };
+
+      steps.forEach(step => {
+        step.addEventListener('click', () => activate(step));
+      });
+
+      const obs = new IntersectionObserver(entries => {
+        const visible = entries.filter(entry => entry.isIntersecting)
+          .sort((a,b) => b.intersectionRatio - a.intersectionRatio)[0];
+        if(visible) activate(visible.target);
+      }, {rootMargin:'-28% 0px -40% 0px', threshold:[0.22,0.5,0.8]});
+
+      steps.forEach(step => obs.observe(step));
+      activate(steps[0]);
+    }
+
+    function animate(){
+      updatePageProgress();
+      const inHorizontal = updateHorizontalZones();
+      compass.classList.toggle('is-horizontal', inHorizontal);
+      compassLabel.textContent = inHorizontal ? 'Across' : 'Down';
+    }
+
+    initChapterObserver();
+    initReveals();
+    initArtifactSteps();
+    layoutHorizontalZones();
+    animate();
+
+    window.addEventListener('scroll', animate, {passive:true});
+    window.addEventListener('resize', () => {
+      layoutHorizontalZones();
+      animate();
     });
   </script>
 </body>
